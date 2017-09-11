@@ -1,0 +1,8 @@
+**11.09**
+* Duration: ~30 minutes
+* Attendees: Client, Alar, Daniel, Märt, Silver
+* The client gave an overview of the requested product
+* Agreed on communication means and on VCS infrastructure
+* Technical suggestions by the client - where to start
+* Weekly overviews of project progress for the client
+* Next meeting - 20.09
