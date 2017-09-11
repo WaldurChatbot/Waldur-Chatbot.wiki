@@ -12,7 +12,7 @@ Daniel Kütt (kyttike)
 
 Alar Leemet (aleemet)
 
-### [[1st iteration|1st iteration]]
-### [[2nd iteration|]]
-### [[3rd iteration|]]
-### [[4th iteration|]]
+### [[1st iteration]]
+### [[2nd iteration]]
+### [[3rd iteration]]
+### [[4th iteration]]
