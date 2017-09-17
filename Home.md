@@ -2,17 +2,22 @@
 
 ### [[Project proposal | https://courses.cs.ut.ee/MTAT.03.138/2017_fall/uploads/Main/WaldurChatbot.pdf]]
 
-### Project members:
+## Project members
 
-Silver Kirotar (SilverKiro)
+Silver Kirotar _(SilverKiro)_  
+Märt Konsap _(m2rtk)_  
+Daniel Kütt _(kyttike)_  
+Alar Leemet _(aleemet)_  
 
-Märt Konsap (m2rtk)
+## Project deadlines
+* **[[1st iteration]] `25 September`**  
+* **[[2nd iteration]] `16 October`**  
+* **[[3rd iteration]] `13 November`**  
+* **[[4th iteration]] `11 December`**  
 
-Daniel Kütt (kyttike)
-
-Alar Leemet (aleemet)
-
-### [[1st iteration]]
-### [[2nd iteration]]
-### [[3rd iteration]]
-### [[4th iteration]]
+## Other deadlines
+* Intermediate demo day **`25 October`**  
+* Select a project to peer-review **`18 November`**  
+* Peer reviews due **`27 November`**  
+* Peer-review responses due **`11 December`**  
+* Final Demo Day **`20 December`**  
