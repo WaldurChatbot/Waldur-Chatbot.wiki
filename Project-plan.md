@@ -24,4 +24,9 @@ Has not done anything.
 #### Responsibilities
 Has not generated any responsibilities.
 
-## 
+## Communication means
+
+The team members are communicating with each other via Telegram. Communication with the client will based on weekly meetings and chatting via Fleep.
+
+## Work process
+## Scope
