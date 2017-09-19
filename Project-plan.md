@@ -1,10 +1,10 @@
 ## Roles in project - Todo
 <table>
     <tr><td>Full name</td><td>GitHub username</td><td>Role</td></tr>
-    <tr><td>Silver Kirotar</td><td>SilverKiro</td><td>Role X</td></tr>
-    <tr><td>Märt Konsap</td><td>m2rtk</td><td>Role X</td></tr>
-    <tr><td>Daniel Kütt</td><td>kyttike</td><td>Role X</td></tr>
-    <tr><td>Alar Leemet</td><td>aleemet</td><td>Role X</td></tr>
+    <tr><td>Silver Kirotar</td><td>SilverKiro</td><td>Tester, ...</td></tr>
+    <tr><td>Märt Konsap</td><td>m2rtk</td><td>Back-end dev, ...</td></tr>
+    <tr><td>Daniel Kütt</td><td>kyttike</td><td>Front-end, Team Leader, Tech Support</td></tr>
+    <tr><td>Alar Leemet</td><td>aleemet</td><td>Back-end lead, ...</td></tr>
 </table>
 
 ### Role 1
