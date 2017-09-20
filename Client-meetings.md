@@ -14,4 +14,4 @@
 * Clarified functional and non-functional requirements
 * API related clarification - graphs should be generated from API data
 * MVP outlined, more feature requests as we progress.
-* Next meeting - 20.09
+* Next meeting - 27.09
