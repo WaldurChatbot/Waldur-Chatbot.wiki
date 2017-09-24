@@ -39,5 +39,4 @@ The team members are communicating with each other via Telegram. Communication w
     * A task is declared done if the functionality in question works as intended - at least two members of the team have revised and tested it on their own computer. CI build with the finished task passes.  
 
 ## Scope  
-#### [Client meetings](https://github.com/m2rtk/Waldur-Chatbot/wiki/Client-meetings)  
 #### [Initial time estimates of issues](https://github.com/m2rtk/Waldur-Chatbot/wiki/Issue-time-estimates)
