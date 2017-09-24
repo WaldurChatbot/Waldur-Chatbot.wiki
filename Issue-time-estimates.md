@@ -22,7 +22,7 @@
 
 [#12](m2rtk/Waldur-Chatbot/issues/12)
 
-[#13](m2rtk/Waldur-Chatbot/issues/13)
+[#13](../issues/13)
 
 ### 3rd iteration
 
