@@ -14,4 +14,4 @@
 5. The bot should be able to query the data from the Waldur REST API.
 6. The main bot logic should be a separate complete package that can be easily integrated with Fleep (and later with Slack + Rocketchat)
 7. The bot should be able to create graphs from queried data (if the graph is deemed helpful).
-[[Use cases]]
+#### [[Use cases]]
