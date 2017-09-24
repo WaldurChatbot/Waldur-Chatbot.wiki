@@ -36,4 +36,4 @@
 5. The user replies: “Tell me about <Project 2 name>.”
 6. The bot replies with the relevant data.
 
-**Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 2.i
+**Associated functional requirements:** 1, 1.ii, 1.iii, 2.i
