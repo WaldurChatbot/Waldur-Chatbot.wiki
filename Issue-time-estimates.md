@@ -10,17 +10,17 @@
 
 ### 2nd iteration
 
-[#6](m2rtk/Waldur-Chatbot/issues/6) 
+[#6](../issues/6) 
 
-[#7](m2rtk/Waldur-Chatbot/issues/7)
+[#7](../issues/7)
 
-[#8](m2rtk/Waldur-Chatbot/issues/8)
+[#8](../issues/8)
 
-[#9](m2rtk/Waldur-Chatbot/issues/9)
+[#9](../issues/9)
 
-[#10](m2rtk/Waldur-Chatbot/issues/10)
+[#10](../issues/10)
 
-[#12](m2rtk/Waldur-Chatbot/issues/12)
+[#12](../issues/12)
 
 [#13](../issues/13)
 
@@ -29,6 +29,6 @@
 
 ### 4th iteration
 
-[#4](m2rtk/Waldur-Chatbot/issues/4)
+[#4](../issues/4)
 
-[#11](m2rtk/Waldur-Chatbot/issues/11)
+[#11](../issues/11)
