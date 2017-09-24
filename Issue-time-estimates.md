@@ -9,7 +9,7 @@
 
 
 ### 2nd iteration
-Currently about 70h of work in total estimated for the 2nd iteration.
+Currently about 70h of work in total estimated for this iteration.
 
 [#6](../issues/6) - 5h
 
