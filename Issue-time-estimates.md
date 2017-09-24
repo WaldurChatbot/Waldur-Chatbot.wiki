@@ -10,19 +10,19 @@
 
 ### 2nd iteration
 
-[#6](../issues/6) 
+[#6](../issues/6) - 5h
 
-[#7](../issues/7)
+[#7](../issues/7) - 40h
 
-[#8](../issues/8)
+[#8](../issues/8) - 4h
 
-[#9](../issues/9)
+[#9](../issues/9) - 7h
 
-[#10](../issues/10)
+[#10](../issues/10) - 8h
 
-[#12](../issues/12)
+[#12](../issues/12) - 4h
 
-[#13](../issues/13)
+[#13](../issues/13) - 2h
 
 ### 3rd iteration
 
