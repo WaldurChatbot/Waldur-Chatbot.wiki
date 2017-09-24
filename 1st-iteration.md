@@ -11,3 +11,5 @@ The idea of the project is to create a chatbot that would allow to use Instant M
 * ### [[Non-functional requirements]]
 
 * ### [[Project plan]]
+
+* ### [[Client meetings]]
