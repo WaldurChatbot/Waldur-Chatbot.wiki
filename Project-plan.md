@@ -7,22 +7,15 @@
     <tr><td>Alar Leemet</td><td>aleemet</td><td>Back-end Lead</td></tr>
 </table>
 
-### Role 1
-Does something.
-#### Responsibilities
-Generates responsibilities.
-### Role 2
-Will do something.
-#### Responsibilities
-Will generate responsibilities.
-### Role 3
-Has done something.
-#### Responsibilities
-Has generated imaginary responsibilities.
-### Role 4
-Has not done anything.
-#### Responsibilities
-Has not generated any responsibilities.
+**Quality Assurance** is responsible of testing the product, managing Wiki, project deployment, etc. Also fixing minor bugs.  
+
+**Team Leader** is responsible of communicating with … people, assigning jobs for team members, etc.  
+
+**Front-end** is responsible of integrating the system in chats, integrating systems to bot for generating charts, making bot ‘generate’ complete sentences, etc.  
+
+**Back-end Developer** is responsible of making the hard stuff.  
+
+**Back-end Lead** is responsible of doing some of the stuff and making the system whole.  
 
 ## Communication means
 
