@@ -15,6 +15,7 @@
 3. The user then replies: “What’s the number of new organisations that were registered this month?”
 4. The bot replies with the requested number of organizations.
 
+**Associated functional requirements:** 1, 1.i, 1.ii, 2.i
 
 ## UC2: Asking for information about monetization and not giving enough details.
 
@@ -35,3 +36,4 @@
 5. The user replies: “Tell me about <Project 2 name>.”
 6. The bot replies with the relevant data.
 
+**Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 2.i
