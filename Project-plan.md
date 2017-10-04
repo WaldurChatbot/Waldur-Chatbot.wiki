@@ -26,10 +26,10 @@ The team members are communicating with each other via Telegram. Communication w
 * How do you determine that the customer is accepting your solution proposal  
     * The customer can express his (dis)satisfaction with the product and give additional input during meetings and if necessary via Fleep. We can also ask the client for feedback by testing our product, which will be set up at a test site.  
 * How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)  
-    * Daniel will assign tasks to the appropriate team members.  
+    * The team leader will assign tasks to the appropriate team members.  
     * Tasks will be completed by the assignee.  
     * Tests will be written for backend but not necessarily for frontend bots as they are not intended to be very complex.  
-    * Verification will be done by the tester.  
+    * Verification will be done by the QA specialist.  
     * Validation will be done by the client.  
 * When do you consider something ready to be published to the customer for review  
     * We will give updates of all of our progress during meetings. This is how we would ensure that we are doing the right thing (from the very beginning) instead of presenting a solution that the customer may not want.  
