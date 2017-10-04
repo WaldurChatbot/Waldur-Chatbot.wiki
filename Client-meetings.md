@@ -1,3 +1,12 @@
+**04.10**
+* Duration: ~15 minutes
+* Video conference
+* Attendees: Client, Alar, Daniel, Märt, Silver
+* Overview of progress given
+* Discussed splitting repository into 3 separate instances
+* Client proposed to give an overview of Waldur API to assignee
+* Next meeting - 11.10
+
 **27.09**
 * Duration: ~20 minutes
 * Attendees: Client, Alar, Daniel, Märt, Silver
@@ -6,7 +15,7 @@
 * Client provided demo environment
 * Client proposed framework (Chatterbot) for product creation
 * Means to learn about Waldur API clarified
-* Next meeting - most likely next week, TBD
+* Next meeting - most likely next week, 04.10 via video
 
 **20.09**
 * Duration: ~25 minutes
