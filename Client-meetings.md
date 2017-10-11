@@ -1,3 +1,11 @@
+**11.10**
+* Duration: 30 minutes
+* Attendees: Client, Alar, Daniel, Märt, Silver
+* Overview of progress given
+* Some ideas on use cases 
+* Client introduced Waldur API
+* Next meeting - TBD
+
 **04.10**
 * Duration: ~15 minutes
 * Video conference
