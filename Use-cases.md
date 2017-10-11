@@ -68,7 +68,7 @@
 
 **Alternative scenarios:**  
 
-2.a. The bot replies “You are not part of “<Project name>” project.”
+2.a. The bot replies “You are not part of “<Project name>” project.”  
 2.b. The bot replies “<Project name> is not using any services.”
 
 **Associated functional requirements:** TODO
