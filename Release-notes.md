@@ -1,0 +1,14 @@
+## 2nd iteration
+### Features
+1. The bot can be accessed via Fleep and Telegram chat.  
+
+2. The bot can be provided with a token from ETAIS.  
+
+3. The bot can get information from Waldur API.  
+
+4. The bot can be asked for information about the projects in ETAIS. Currently available:  
+a) Names and amount of the projects - by asking the bot about “my projects”.  
+
+5. The bot can answer to general sentences via ChatterBot. Depending on the input, the answers can be irrelevant.  
+
+### Scope changes
