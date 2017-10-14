@@ -1,6 +1,6 @@
 ## 2nd iteration
 ### Features
-1. The bot can be accessed via Fleep and Telegram chat.  
+1. The bot can be accessed via Fleep and [Telegram](http://t.me/waldur_bot) chat.  
 
 2. The bot can be provided with a token from ETAIS.  
 
