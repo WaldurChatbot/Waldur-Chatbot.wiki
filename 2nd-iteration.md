@@ -1,7 +1,7 @@
 * ### [[Application functionality]]  
 * ### Continuous Integration  
 The CI is done with Travis.  
-The project itself is being deployed to a VM provided by ETAIS, and chatting with the lastly deployed bot is currently accessible via Fleep. (Provided that one has access to the correct chat).  
+The project itself is being deployed to a VM provided by ETAIS, and chatting with the lastly deployed bot is currently accessible via Fleep and [Telegram](t.me/waldur_bot). (Provided that one has access to the correct chat).  
 * ### [[Detailed requirements]]  
 * ### [[UI wireframes/mockups]]  
 This task is not directly applicable, due to we do not need to create any kind of chat application within this project. There are representative examples of "input-output" resulted from chatting with the bot.
