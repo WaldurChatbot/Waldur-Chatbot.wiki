@@ -11,19 +11,17 @@
 ### 2nd iteration
 Currently about 70h of work in total estimated for this iteration.
 
-[#6](../issues/6) - 5h
+[~~#6~~](../issues/6) - 5h
 
-[#7](../issues/7) - 40h
+[~~#7~~](../issues/7) - 40h
 
-[#8](../issues/8) - 4h
+[~~#8~~](../issues/8) - 4h
 
-[#9](../issues/9) - 7h
+[~~#10~~](../issues/10) - 8h
 
-[#10](../issues/10) - 8h
+[~~#12~~](../issues/12) - 4h
 
-[#12](../issues/12) - 4h
-
-[#13](../issues/13) - 2h
+[~~#13~~](../issues/13) - 2h
 
 ### 3rd iteration
 
@@ -31,5 +29,7 @@ Currently about 70h of work in total estimated for this iteration.
 ### 4th iteration
 
 [#4](../issues/4)
+
+[#9](../issues/9) - 7h
 
 [#11](../issues/11)
