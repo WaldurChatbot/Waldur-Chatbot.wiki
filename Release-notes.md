@@ -10,5 +10,3 @@
 a) Names and amount of the projects - by asking the bot about “my projects”.  
 
 5. The bot can answer to general sentences via ChatterBot. Depending on the input, the answers can be irrelevant.  
-
-### Scope changes
