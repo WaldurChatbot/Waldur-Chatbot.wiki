@@ -10,7 +10,7 @@
 ## Entering a chat with the bot.
 ### Fleep
 
-#### 1. Join the chat with the bot via the following link: https://fleep.io/chat/G0xzIA-BQq2iiADMqjZuZA
+#### 1. Join the chat with the bot via the following link: https://fleep.io/chat/<The_Chat_ID_As_specified_in_conf> (live version chat can be found here: https://fleep.io/chat?cid=G0xzIA-BQq2iiADMqjZuZA )
 #### 2. If needed, sign in / sign up to Fleep
 
 ### Telegram
