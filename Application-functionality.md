@@ -13,6 +13,9 @@
 ## Chatting with the bot.
 
 ### To chat with the bot, use "!" (exclamation mark) in front of the message you would like to send.
+Currently available information from Waldur API:  
+a) Names and amount of the projects within organisation - by asking the bot about “my projects”.  
+b) Names and amount of the services used within organisation - by asking the bot about “my services”.  
 
 ## Acquiring a token for the bot and asking about your projects.
 ### 1. Sign in with your account in [ETAIS](https://minu.etais.ee).  
