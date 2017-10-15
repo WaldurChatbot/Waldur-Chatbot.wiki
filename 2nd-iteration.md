@@ -1,3 +1,4 @@
+* ### [[Setting up local project]]
 * ### [[Application functionality]]  
 * ### Continuous Integration  
 The CI is done with [Travis](https://travis-ci.org/WaldurChatbot). The relevant files are [.travis.yml](https://github.com/WaldurChatbot/Waldur-Chatbot/blob/master/.travis.yml) and all the files in [.travis](https://github.com/WaldurChatbot/Waldur-Chatbot/blob/master/.travis)  
