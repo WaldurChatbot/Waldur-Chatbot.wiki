@@ -15,7 +15,7 @@
 3. The actor then replies: “What’s the number of new organisations that were registered in this month?”
 4. The bot replies with the requested number of organisations.
 
-**Associated functional requirements:** 1, 1.i, 1.ii, 2.i
+**Associated functional requirements:** 1, 1.i, 1.ii, 1.iv, 2.i, 3
 
 ## UC2: Asking for information about monetisation and not giving enough details.
 
@@ -36,7 +36,7 @@
 5. The actor replies: “Tell me about <Project 2 name>.”
 6. The bot replies with the relevant data.
 
-**Associated functional requirements:** 1, 1.ii, 1.iii, 2.i
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3
 
 ## UC3: Owner asks about organisations he/she is part of.  
 
@@ -46,14 +46,14 @@
 
 **Main scenario:**  
 
-1. The actor asks the bot “Which organisations do I own?”  
-2. The bot replies “You own a total of <no. of organisations> organisation(s). Here is the list of the organisations: <list of organisations>”. 
+1. The actor asks the bot “Which projects am I part of?”  
+2. The bot replies “You are part of <no. of projects> project(s). Here is the list of the projects: \<list of projects>”. 
 
 **Alternative scenario:**  
 
-2. The bot replies “Can’t find any organisations associated with your account.”
+2. The bot replies “Can’t find any projects associated with your account.”
 
-**Associated functional requirements:** TODO
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
 
 ## UC4: Owner is asking about the services his/her project is currently using.
 
@@ -63,12 +63,11 @@
 
 **Main scenario:**  
 
-1. The actor asks the bot “What kind of services is my project <Project name> using?”  
-2. The bot replies “Your project <Project name> is using the following services: <list of services>.”  
+1. The actor asks the bot “What kind of services is my organisation using?”  
+2. The bot replies “Your organisation is using the following services: \<list of services>.”  
 
 **Alternative scenarios:**  
 
-2.a. The bot replies “You are not part of “<Project name>” project.”  
-2.b. The bot replies “<Project name> is not using any services.”
+2. The bot replies “Your organisation is not using any services.”
 
-**Associated functional requirements:** TODO
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
