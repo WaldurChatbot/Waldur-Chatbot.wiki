@@ -1,3 +1,5 @@
+In addition to steps in ReadMe, the following are also required for the app to start running locally.
+
 ## Configuring chat front-end
 ### Fleep
 
