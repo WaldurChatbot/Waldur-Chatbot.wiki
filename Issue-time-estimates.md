@@ -9,7 +9,7 @@
 
 
 ### 2nd iteration
-Currently about 70h of work in total estimated for this iteration.  
+Currently about 70h of work in total was estimated for this iteration.  
 ([#9](../issues/9) was moved to [4th iteration](#4th-iteration))
 
 [~~#6~~](../issues/6) - 5h
@@ -26,6 +26,13 @@ Currently about 70h of work in total estimated for this iteration.
 
 ### 3rd iteration
 
+[#21](../issues/21) - 10h
+
+[#22](../issues/22) - 40h
+
+[#23](../issues/23) - 40h
+
+[#24](../issues/24) - 31h
 
 ### 4th iteration
 
