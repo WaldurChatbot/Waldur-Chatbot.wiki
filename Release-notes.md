@@ -22,3 +22,6 @@ b) Names and amount of the services used within organisation - by asking the bot
 * Removed NFR 1, 2 as they were deemed untestable
 * Merged NFR 6, 7 with new NFR 4
 * Better wording for NFR 4
+#### 3. Use cases
+* Added 2 cases about data querying for actor "owner": 3 and 4
+* Replaced "user" with "actor" in all use cases to avoid confusion
