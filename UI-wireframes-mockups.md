@@ -14,3 +14,6 @@ QUERYING
 `I: "!Who is working on 'five'?`  
 `O: "4 people are working on project 'five': 'Leinad Ttük', 'Rala Temeel', 'Träm Pasnok', 'Revlis Ratorik'`  
 
+INVALID INPUT/BOT DOES NOT UNDERSTAND  
+`I: !So is our date for the Star Wars movie still in order?`  
+`O: I'm sorry, I couldn't find you anything reasonable, please try to be more specific `  
