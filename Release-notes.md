@@ -7,6 +7,7 @@
 3. The bot can get information from Waldur API.  
 
 4. The bot can be asked for information about the projects in ETAIS. Currently available:  
-a) Names and amount of the projects - by asking the bot about “my projects”.  
+a) Names and amount of the projects within organisation - by asking the bot about “my projects”.  
+b) Names and amount of the services used within organisation - by asking the bot about “my services”.  
 
 5. The bot can answer to general sentences via ChatterBot. Depending on the input, the answers can be irrelevant.  
