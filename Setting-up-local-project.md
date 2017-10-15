@@ -1,4 +1,4 @@
-## Configuring chat front-end for personal use
+## Configuring chat front-end
 ### Fleep
 
 #### 1. Navigate to "/Fleepbot" (front-end root directory)
