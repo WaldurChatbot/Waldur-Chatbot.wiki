@@ -13,3 +13,12 @@ b) Names and amount of the services used within organisation - by asking the bot
 5. The bot can answer to general sentences via ChatterBot. Depending on the input, the answers can be irrelevant.  
 
 ### [Bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ABug%20is%3Aopen)
+
+### Changes to requirements (as compared to 1st iteration): 
+#### 1. Functional requirements
+* Moved functional requirements, that described no functionality, to non-functional requirements: FR 3, 4, 6 -> NFR 4, 5, 7
+* Specified functional requirement 2.2
+#### 2. Non-Functional requirements
+* Removed NFR 1, 2 as they were deemed untestable
+* Merged NFR 6, 7 with new NFR 4
+* Better wording for NFR 4
