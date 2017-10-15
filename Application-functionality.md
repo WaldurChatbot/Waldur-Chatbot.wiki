@@ -1,4 +1,20 @@
-## Acquiring a token for the bot.
+## Entering a chat with the bot.
+### Fleep
+
+#### 1. Join the chat with the bot via the following link: https://fleep.io/chat/G0xzIA-BQq2iiADMqjZuZA
+#### 2. If needed, sign in / sign up to Fleep
+
+### Telegram
+
+#### 1. Sign in / Sign up to Telegram
+#### 2. Search for @waldur_bot
+#### 3. Click on "waldur" and click "Start"
+
+## Chatting with the bot.
+
+### To chat with the bot, use "!" (exclamation mark) in front of the message you would like to send.
+
+## Acquiring a token for the bot and asking about your projects.
 ### 1. Sign in with your account in [ETAIS](https://minu.etais.ee).  
 
 ### 2. Navigate to your profile management.  
