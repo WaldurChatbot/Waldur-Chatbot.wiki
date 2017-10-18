@@ -1,10 +1,19 @@
+**18.10**
+* Duration: ~30 min
+* Attendees: Client, Alar, Märt
+* Overview of progress given
+* Client proposed NLTK for natural language processing
+* Agreed to implement graph generating during 3rd iteration and authentication enhancements during 4th iteration
+* Client requested functionality: the product to be able to create VM-s in the specified cloud platform
+* Next meeting - 25.10
+
 **11.10**
 * Duration: 30 minutes
 * Attendees: Client, Alar, Daniel, Märt, Silver
 * Overview of progress given
 * Some ideas on use cases 
 * Client introduced Waldur API
-* Next meeting - TBD
+* Next meeting - 18.10
 
 **04.10**
 * Duration: ~15 minutes
