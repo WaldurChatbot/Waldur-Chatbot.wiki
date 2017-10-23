@@ -1,5 +1,5 @@
 
-1. The bot should respond to any input it receives. **[UC1](../Use-cases), [UC2](../Use-cases), [UC3](../Use-cases#uc3-owner-asks-about-organisations-heshe-is-part-of), [UC4](../Use-cases)**
+1. The bot should respond to any input it receives. **[UC1](../wiki/Use-cases), [UC2](../Use-cases), [UC3](../Use-cases#uc3-owner-asks-about-organisations-heshe-is-part-of), [UC4](../Use-cases)**
     1) If the bot doesn’t understand the input, it should ask for more simplified input. **[UC1](../Use-cases)**
     2) If the bot understands the input, it should respond with correct information. **[UC1](../Use-cases), [UC2](../Use-case), [UC3](../Use-cases), [UC4](../Use-cases)**
     3) If the bot needs more information to find an answer, it should ask for more information. **[UC2](../Use-cases)**
