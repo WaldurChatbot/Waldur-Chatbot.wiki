@@ -46,8 +46,8 @@
 
 **Main scenario:**  
 
-1. The actor asks the bot “Which projects am I part of?”  
-2. The bot replies “You are part of <no. of projects> project(s). Here is the list of the projects: \<list of projects>”. 
+1. The actor asks the bot “Please show me my current projects.”  
+2. The bot replies “You have <no. of projects> projects. They are \<list of projects>”. 
 
 **Alternative scenario:**  
 
