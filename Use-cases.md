@@ -51,7 +51,7 @@
 
 **Alternative scenario:**  
 
-2. The bot replies “Can’t find any projects associated with your account.”
+2. If the actor has only one project, the bot replies “You have 1 project. The project is \<name of project>”
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
 
