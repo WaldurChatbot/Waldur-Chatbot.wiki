@@ -70,4 +70,21 @@
 
 2. If the actor's organisation is using only one service, the bot replies “Your organisation is using 1 service. This service is \<name of service>”  
 
-**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+
+## UC5: Owner is asking about the virtual machines his organisation is currently using.  
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**   
+
+1. The actor asks the bot “Can you show me which virtual machines my organisation is using?”  
+2. The bot replies "You have \<no. of VMs> virtual machines. Here are their names and public IPs \<list of names and IP addresses>.”  
+
+**Alternative scenario:**  
+
+2. If the actor's organisation has only one virtual machine, the bot replies "You have 1 virtual machine. The virtual machine is \<name of VM>. It's public IP is \<IP address of VM>.”  
+
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
