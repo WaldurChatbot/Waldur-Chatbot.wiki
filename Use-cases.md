@@ -64,10 +64,10 @@
 **Main scenario:**  
 
 1. The actor asks the bot “What kind of services is my organisation using?”  
-2. The bot replies “Your organisation is using the following services: \<list of services>.”  
+2. The bot replies “Your organisation is using <no. of services> services. They are \<list of services>.”  
 
 **Alternative scenarios:**  
 
-2. The bot replies “Your organisation is not using any services.”
+2. If the actor's organisation is using only one service, the bot replies “Your organisation is using 1 service. This service is \<name of service>”  
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
