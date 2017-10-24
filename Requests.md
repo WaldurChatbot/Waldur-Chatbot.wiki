@@ -1,0 +1,17 @@
+# This page is for showing currently supported requests
+See [requests.py](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/develop/backend/waldur/logic/requests.py)@develop for latest requests ~~and [requests.py](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/master/backend/waldur/logic/requests.py)@master for currently supported requests in CD~~.
+## Requests
+### Get services  
+ID = 1  
+NAME = 'get_services'  
+class name = GetServicesRequest  
+
+### Get projects  
+ID = 2  
+NAME = 'get_projects'  
+class name = GetProjectsRequest  
+
+### Get virtual machines
+ID = 3  
+NAME = 'get_vms'  
+class name = GetVmsRequest  
