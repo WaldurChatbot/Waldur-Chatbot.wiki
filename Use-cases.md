@@ -38,7 +38,7 @@
 
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3
 
-## UC3: Owner asks about organisations he/she is part of.  
+## UC3: Owner asks about projects he/she is participating in.  
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
   
