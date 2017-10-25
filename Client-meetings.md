@@ -1,6 +1,6 @@
 **25.10**
 * Duration: ~20 minutes
-* Attendees: Client, Alar, Märt
+* Attendees: Client, Alar, Daniel, Märt, Silver
 * Overview of progress given
 * Specified functionalities, that should be finished by next week
 * Agreed on functionalities, that should be finished by the end of the iteration
