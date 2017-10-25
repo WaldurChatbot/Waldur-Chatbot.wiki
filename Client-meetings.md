@@ -1,3 +1,12 @@
+**25.10**
+* Duration: ~20 minutes
+* Attendees: Client, Alar, Märt
+* Overview of progress given
+* Specified functionalities, that should be finished by next week
+* Agreed on functionalities, that should be finished by the end of the iteration
+* Some feedback on setting up local project
+* Next meeting - 25.10
+
 **18.10**
 * Duration: ~30 min
 * Attendees: Client, Alar, Märt
