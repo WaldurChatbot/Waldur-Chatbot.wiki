@@ -30,5 +30,23 @@ parameters = None
 ID = 5  
 NAME = 'get_totalcosts'  
 class name = GetTotalCostGraphRequest  
-parameters = Currently none, to implement 'total', 'monthly', and maybe 'annually'  
+parameters = Implement 'cycle': {'total', 'monthly', 'annually'}.  
+
+### Get team members
+ID = ?  
+NAME = 'get_team'  
+class name = ?  
+parameters = Implement 'group': {'organisation', 'team'}.   
+
+### Get audit log
+ID = ?  
+NAME = 'get_audit_log'  
+class name = ?  
+parameters = Implement 'entity': {'project', 'organisation'}.  
+
+### Create a virtual machine
+ID = ?  
+NAME = 'create_vm'  
+class name = ?  
+parameters = Implement {'public_ip', 'cloud_name', ~~'cloud_type',~~ 'ram', 'cores', 'space'}  
 
