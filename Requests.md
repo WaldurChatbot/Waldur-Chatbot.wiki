@@ -6,13 +6,29 @@
 ID = 1  
 NAME = 'get_services'  
 class name = GetServicesRequest  
+parameters = None  
 
 ### Get projects  
 ID = 2  
 NAME = 'get_projects'  
 class name = GetProjectsRequest  
+parameters = None  
 
 ### Get virtual machines
 ID = 3  
 NAME = 'get_vms'  
 class name = GetVmsRequest  
+parameters = None  
+
+### Get organisations
+ID = 4  
+NAME = 'get_organisations'  
+class name = GetOrganisationsRequest  
+parameters = None  
+
+### Get total cost graph
+ID = 5  
+NAME = 'get_totalcosts'  
+class name = GetTotalCostGraphRequest  
+parameters = Currently none, to implement 'total', 'monthly', and maybe 'annually'  
+
