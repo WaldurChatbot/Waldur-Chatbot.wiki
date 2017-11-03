@@ -113,3 +113,22 @@
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+
+## UC7: Owner is asking about his organisation’s total cost annually.
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**   
+
+1. The actor asks the bot “Please tell me the total annual cost in my organisation \<organisation name>.”  
+2. The bot replies “Here is a graph about your organisation’s expenses annually.”  
+3. The bot sends a picture of a graph describing total annual costs in actor’s organisation.  
+
+**Alternative scenario:**  
+
+2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+ 
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 2.ii, 3, 4 
+
