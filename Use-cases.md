@@ -51,8 +51,9 @@
 
 **Alternative scenario:**  
 
-2.a) If the actor has only one project, the bot replies “You have 1 project. The project is \<name of project>”
-2.b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+2.  
+    a) If the actor has only one project, the bot replies “You have 1 project. The project is \<name of project>”  
+    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
 
@@ -69,8 +70,9 @@
 
 **Alternative scenarios:**  
 
-2.a) If the actor's organisation is using only one service, the bot replies “Your organisation is using 1 service. This service is \<name of service>”  
-2.b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+2.  
+    a) If the actor's organisation is using only one service, the bot replies “Your organisation is using 1 service. This service is \<name of service>”  
+    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 
@@ -87,7 +89,8 @@
 
 **Alternative scenario:**  
 
-2.a) If the actor's organisation has only one virtual machine, the bot replies “You have 1 virtual machine. The virtual machine is \<name of VM>. It's public IP is \<IP address of VM>.”  
-2.b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+2.  
+    a) If the actor's organisation has only one virtual machine, the bot replies “You have 1 virtual machine. The virtual machine is \<name of VM>. It's public IP is \<IP address of VM>.”  
+    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
