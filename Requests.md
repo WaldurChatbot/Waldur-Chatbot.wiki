@@ -30,7 +30,7 @@ parameters = None
 ID = 5  
 NAME = 'get_totalcosts'  
 class name = GetTotalCostGraphRequest  
-parameters = Implement 'cycle': {'total', 'monthly', 'annually'}  
+parameters = Implement {'cycle': {'total', 'monthly', 'annually'}, 'entity': {'project', 'organisation', 'all'}}  
 
 ### Get team members
 ID = ?  
