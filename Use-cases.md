@@ -47,12 +47,12 @@
 **Main scenario:**  
 
 1. The actor asks the bot “Please show me my current projects.”  
-2. The bot replies “You have <no. of projects> projects. They are \<list of projects>”. 
+2. The bot replies “You have <no. of projects> projects. They are \<list of projects>.” 
 
 **Alternative scenario:**  
 
 2.  
-    a) If the actor has only one project, the bot replies “You have 1 project. The project is \<name of project>”  
+    a) If the actor has only one project, the bot replies “You have 1 project. The project is \<name of project>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
@@ -71,7 +71,7 @@
 **Alternative scenarios:**  
 
 2.  
-    a) If the actor's organisation is using only one service, the bot replies “Your organisation is using 1 service. This service is \<name of service>”  
+    a) If the actor's organisation is using only one service, the bot replies “Your organisation is using 1 service. This service is \<name of service>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
@@ -91,6 +91,25 @@
 
 2.  
     a) If the actor's organisation has only one virtual machine, the bot replies “You have 1 virtual machine. The virtual machine is \<name of VM>. It's public IP is \<IP address of VM>.”  
+    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+ 
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+
+## UC6: User is asking about the organisations he/she is part of.   
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Any user 
+
+**Main scenario:**   
+
+1. The actor asks the bot “Please tell me what organisations am I part of.”  
+2. The bot replies “You are part of <no. of organisations> organisations. They are \<list of organisations>.”  
+
+**Alternative scenario:**  
+
+2.  
+    a) If the actor has only one project, the bot replies “You are part of one organisation. This organisation is \<name of organisation>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
