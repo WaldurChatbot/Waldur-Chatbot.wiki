@@ -6,19 +6,19 @@
 ID = 1  
 NAME = 'get_services'  
 class name = GetServicesRequest  
-parameters = None  
+parameters = Implement 'entity': {'project', 'organisation', 'all'}  
 
 ### Get projects  
 ID = 2  
 NAME = 'get_projects'  
 class name = GetProjectsRequest  
-parameters = None  
+parameters = Implement 'entity': {'organisation', 'all'}   
 
 ### Get virtual machines
 ID = 3  
 NAME = 'get_vms'  
 class name = GetVmsRequest  
-parameters = None  
+parameters = Implement 'entity': {'project', 'organisation', 'all'}  
 
 ### Get organisations
 ID = 4  
@@ -30,19 +30,19 @@ parameters = None
 ID = 5  
 NAME = 'get_totalcosts'  
 class name = GetTotalCostGraphRequest  
-parameters = Implement 'cycle': {'total', 'monthly', 'annually'}.  
+parameters = Implement 'cycle': {'total', 'monthly', 'annually'}  
 
 ### Get team members
 ID = ?  
 NAME = 'get_team'  
 class name = ?  
-parameters = Implement 'group': {'organisation', 'team'}.   
+parameters = Implement 'group': {'organisation', 'team'}   
 
 ### Get audit log
 ID = ?  
 NAME = 'get_audit_log'  
 class name = ?  
-parameters = Implement 'entity': {'project', 'organisation'}.  
+parameters = Implement 'entity': {'project', 'organisation'}  
 
 ### Create a virtual machine
 ID = ?  
