@@ -98,11 +98,11 @@ parameters = Implement {'type', 'project', 'organisation'} - if project name is 
 ID = ?  
 NAME = 'create_vpc'  
 class name = ?  
-parameters = Implement {'provider', 'project', 'organisation'} - if project name is unique, default 'organisation': None
+parameters = Implement {'provider', 'project', 'organisation', 'ram', 'cores', 'space'} - if project name is unique, default 'organisation': None
 
 ### Create a virtual machine
 ID = ?  
 NAME = 'create_vm'  
 class name = ?  
-parameters = Implement {'public_ip', 'cloud_name', ~~'cloud_type',~~ 'ram', 'cores', 'space'}  
+parameters = Implement {'ip_type', 'cloud_type', 'cloud_name', 'project', 'organisation', 'ram', 'cores', 'space'} - if project name is unique, default 'organisation': None  
 
