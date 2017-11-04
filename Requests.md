@@ -68,7 +68,37 @@ NAME = 'get_audit_log_project'
 class name = ?  
 parameters = Implement {'project', 'organisation'} - if project name is unique, default 'organisation': None  
 
+### Help
+ID = ?  
+NAME = 'get_help'  
+class name = ?  
+parameters = None  
+
+### List private clouds
+ID = ?  
+NAME = 'get_private_clouds'  
+class name = ?  
+parameters = None  
+
+### List private clouds in organisation X
+ID = ?  
+NAME = 'get_private_clouds_organisation'  
+class name = ?  
+parameters = Implement 'organisation'  
+
+### List private clouds in project X, organisation Y
+ID = ?  
+NAME = 'get_private_clouds_project'  
+class name = ?  
+parameters = Implement {'project', 'organisation'} - if project name is unique, default 'organisation': None  
+
 ## Actions
+
+### Create a VPC from provider X in project Y, organisation Y 
+ID = ?  
+NAME = 'create_vpc'  
+class name = ?  
+parameters = Implement {'provider', 'project', 'organisation'} - if project name is unique, default 'organisation': None
 
 ### Create a virtual machine
 ID = ?  
