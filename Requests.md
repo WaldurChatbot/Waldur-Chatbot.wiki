@@ -24,19 +24,19 @@ parameters = None
 ID = 3  
 NAME = 'get_vms'  
 class name = GetVmsRequest  
-parameters = None  
+parameters = Implement 'type'  
 
 ### List virtual machines in organisation X
 ID = ?  
 NAME = 'get_vms_organisation'  
 class name = ?  
-parameters = Implement 'organisation'  
+parameters = Implement {'type', 'organisation'}  
 
 ### List virtual machines in project X, organisation Y
 ID = ?  
 NAME = 'get_vms_project'  
 class name = ?  
-parameters = Implement {'project', 'organisation'} - if project name is unique, default 'organisation': None  
+parameters = Implement {'type', 'project', 'organisation'} - if project name is unique, default 'organisation': None  
 
 ### List organisations
 ID = 4  
@@ -78,19 +78,19 @@ parameters = None
 ID = ?  
 NAME = 'get_private_clouds'  
 class name = ?  
-parameters = None  
+parameters = Implement 'type'  
 
 ### List private clouds in organisation X
 ID = ?  
 NAME = 'get_private_clouds_organisation'  
 class name = ?  
-parameters = Implement 'organisation'  
+parameters = Implement {'type', 'organisation'}  
 
 ### List private clouds in project X, organisation Y
 ID = ?  
 NAME = 'get_private_clouds_project'  
 class name = ?  
-parameters = Implement {'project', 'organisation'} - if project name is unique, default 'organisation': None  
+parameters = Implement {'type', 'project', 'organisation'} - if project name is unique, default 'organisation': None  
 
 ## Actions
 
