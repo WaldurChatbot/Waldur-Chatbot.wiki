@@ -1,4 +1,4 @@
-## UC1: Asking for information about global cloud service data.
+## ~UC1: Asking for information about global cloud service data.~
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
 
@@ -17,7 +17,7 @@
 
 **Associated functional requirements:** 1, 1.i, 1.ii, 1.iv, 2.i, 3
 
-## UC2: Asking for information about monetisation and not giving enough details.
+## ~UC2: Asking for information about monetisation and not giving enough details.~
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
 
