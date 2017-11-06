@@ -1,4 +1,17 @@
 ## 3rd iteration
+### Features
+1. New requests.  
+
+2. Machine learning...  
+
+### [Bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ABug%20is%3Aopen)
+
+### Changes to scope: 
+#### 1. Requests
+* Finally have all the requests documented that are to be solved within our scope  
+#### 2. Use cases
+* "Removed" 2 initial use cases, UC1 and UC2, from our scope (not required, unimportant, no access, etc.)  
+* Added some use cases ...  
 ## 2nd iteration
 ### Features
 1. The bot can be accessed via Fleep and [Telegram](http://t.me/waldur_bot) chat.  
