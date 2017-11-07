@@ -70,10 +70,11 @@ Organisation 'Waldur Maie':
     b) If the actor has no project, the bot just replies “You don't have any projects.”  
     c) If the bot does not understand the question, it just replies “I am sorry, but I do not understand.”  
 
-**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-projects-by-organisations)**  
 
 ## UC-4
-### Owner is asking about the services his/her project is currently using.
+### Owner is asking about the providers his/her organisation is allowed to use.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -91,6 +92,7 @@ Organisation 'Waldur Maie':
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-providers-in-organisation-x)**  
 
 ## UC-5
 ### Owner is asking about the virtual machines his organisation is currently using.  
@@ -111,6 +113,7 @@ Organisation 'Waldur Maie':
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-virtual-machines-in-organisation-x)**  
 
 ## UC-6
 ### User is asking about the organisations he/she is part of.   
@@ -131,6 +134,7 @@ Organisation 'Waldur Maie':
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-organisations)**  
 
 ## UC-7
 ### Owner is asking about his organisation’s total cost annually.
@@ -149,5 +153,6 @@ Organisation 'Waldur Maie':
 
 2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
-**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 2.ii, 3, 4 
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 2.ii, 3, 4  
+**[Associated request](../wiki/Requests#show-expenses-of-organisation-with-a-chart)**  
 
