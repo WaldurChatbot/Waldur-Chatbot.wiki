@@ -50,13 +50,25 @@
 **Main scenario:**  
 
 1. The actor asks the bot “Please show me my current projects.”  
-2. The bot replies “You have <no. of projects> projects. They are \<list of projects>.” 
+2. The bot replies “You have \<no. of projects> projects in total.”  
+3. The bot replies “Organisation '\<org_name>':”  
+4. The bot replies “\<lists projects in organisation, each project on new line>.”  
 
+Example reply:   
+```
+You have 3 projects in total.  
+Organisation 'Waldur Chatbot testbed (LTAT.05.005)':  
+    Waldur Chatbot testbed  
+    2nd project  
+Organisation 'Waldur Maie':  
+    W-M project  
+```
 **Alternative scenario:**  
 
 2.  
-    a) If the actor has only one project, the bot replies “You have 1 project. The project is \<name of project>.”  
-    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    a) If the actor has only one project, the bot replies “You have 1 project in total.” + 3. and 4.  
+    b) If the actor has no project, the bot just replies “You don't have any projects.”  
+    c) If the bot does not understand the question, it just replies “I am sorry, but I do not understand.”  
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
 
