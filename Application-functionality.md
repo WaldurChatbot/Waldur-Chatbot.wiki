@@ -14,9 +14,9 @@
 
 ### To chat with the bot, use "!" (exclamation mark) in front of the message you would like to send.
 Currently available information from Waldur API:  
-a) Names and amount of the projects within organisation - by asking the bot about “my projects”. **[UC3](../wiki/Use-cases#uc3-owner-asks-about-organisations-heshe-is-part-of)**  
-b) Names and amount of the services used within organisation - by asking the bot about “my services”. **[UC4](../wiki/Use-cases#uc4-owner-is-asking-about-the-services-hisher-project-is-currently-using)**  
-c) Names and amount of the virtual machines used within organisation - by asking the bot about “my virtual machines” **[UC5](../wiki/Use-cases#uc5-owner-is-asking-about-the-virtual-machines-his-organisation-is-currently-using)**  
+a) Names and amount of the projects within organisation - by asking the bot about “my projects”. **[UC-3](../wiki/Use-cases#uc-3)**  
+b) Names and amount of the services used within organisation - by asking the bot about “my services”. **[UC-4](../wiki/Use-cases#uc-4)**  
+c) Names and amount of the virtual machines used within organisation - by asking the bot about “my virtual machines” **[UC-5](../wiki/Use-cases#uc-5)**  
 
 ## Acquiring a token for the bot and asking about your projects.
 ### 1. Sign in with your account in [ETAIS](https://minu.etais.ee).  
