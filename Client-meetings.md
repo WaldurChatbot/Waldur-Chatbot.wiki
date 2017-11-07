@@ -5,7 +5,7 @@
 * Specified functionalities, that should be finished by next week
 * Agreed on functionalities, that should be finished by the end of the iteration
 * Some feedback on setting up local project
-* Next meeting - 25.10
+* Next meeting - 08.11
 
 **18.10**
 * Duration: ~30 min
