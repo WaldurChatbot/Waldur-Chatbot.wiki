@@ -1,4 +1,5 @@
-## ~UC1: Asking for information about global cloud service data.~
+## ~UC-1~
+### Asking for information about global cloud service data.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
 
@@ -17,7 +18,8 @@
 
 **Associated functional requirements:** 1, 1.i, 1.ii, 1.iv, 2.i, 3
 
-## ~UC2: Asking for information about monetisation and not giving enough details.~
+## ~UC-2~
+### Asking for information about monetisation and not giving enough details.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
 
@@ -38,7 +40,8 @@
 
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3
 
-## UC3: Owner asks about projects he/she is participating in.  
+## UC-3
+### Owner asks about projects he/she is participating in.  
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
   
@@ -57,7 +60,8 @@
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3
 
-## UC4: Owner is asking about the services his/her project is currently using.
+## UC-4
+### Owner is asking about the services his/her project is currently using.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -76,7 +80,8 @@
 
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 
-## UC5: Owner is asking about the virtual machines his organisation is currently using.  
+## UC-5
+### Owner is asking about the virtual machines his organisation is currently using.  
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -95,7 +100,8 @@
  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 
-## UC6: User is asking about the organisations he/she is part of.   
+## UC-6
+### User is asking about the organisations he/she is part of.   
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -114,7 +120,8 @@
  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 
-## UC7: Owner is asking about his organisation’s total cost annually.
+## UC-7
+### Owner is asking about his organisation’s total cost annually.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
