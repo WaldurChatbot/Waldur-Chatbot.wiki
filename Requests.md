@@ -3,10 +3,10 @@
 2. See [requests.yml](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/develop/backend/waldur/corpus/requests.yml)@develop ~~and [requests.yml](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/master/backend/waldur/logic/requests.yml)@master~~ for current training data.
 ## Informational requests
 ### List providers in organisation X  
-ID = 1  
-NAME = 'get_services'  
+ID = 6  
+NAME = 'get_services_by_organisation'  
 use case = [UC-4](../wiki/Use-cases#uc-4)  
-class name = GetServicesRequest  
+class name = GetServicesByOrganisationRequest  
 parameters = Implement 'organisation'  
 
 ### List providers in project X, organisation Y  
@@ -31,10 +31,10 @@ class name = GetVmsRequest
 parameters = ~Implement 'type'~ None, hardcoded 'type': 'OpenStack.Instance'  
 
 ### List virtual machines in organisation X
-ID = ?  
+ID = 8  
 NAME = 'get_vms_organisation'  
 use case = [UC-5](../wiki/Use-cases#uc-5)  
-class name = ?  
+class name = GetVmsByOrganisationRequest  
 parameters = Implement {~'type',~ 'organisation'}, hardcoded 'type': 'OpenStack.Instance'  
 
 ### List virtual machines in project X, organisation Y
@@ -59,10 +59,10 @@ class name = GetTotalCostGraphRequest
 parameters = Implement {'cycle': {'total', 'monthly', 'annually'}, 'organisation'} - default 'cycle': 'annually'  
 
 ### List team members in organisation X
-ID = ?  
+ID = 10  
 NAME = 'get_team_of_organisation'  
 use case = [UC-8](../wiki/Use-cases#uc-8)  
-class name = ?  
+class name = GetTeamOfOrganisationRequest  
 parameters = Implement 'organisation'  
 
 ### What happened in organisation X
@@ -87,10 +87,10 @@ class name = ?
 parameters = None  
 
 ### List private clouds
-ID = ?  
+ID = 9  
 NAME = 'get_private_clouds'  
 use case = [UC-15](../wiki/Use-cases#uc-15)  
-class name = ?  
+class name = GetPrivateCloudsRequest  
 parameters = ~Implement 'type'~ None, hardcoded 'type': 'OpenStack.Tenant'  
 
 ### List private clouds in organisation X
@@ -117,9 +117,9 @@ class name = ?
 parameters = Implement {'provider', 'project', 'organisation', 'ram', 'cores', 'space'} - if project name is unique, default 'organisation': None
 
 ### Create a virtual machine
-ID = ?  
+ID = 7  
 NAME = 'create_vm'  
 use case = [UC-19](../wiki/Use-cases#uc-19)  
-class name = ?  
+class name = CreateVMRequest  
 parameters = Implement {'ip_type', 'cloud_type', 'cloud_name', 'project', 'organisation', 'ram', 'cores', 'space'} - if project name is unique, default 'organisation': None  
 
