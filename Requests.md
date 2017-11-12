@@ -60,7 +60,7 @@ parameters = Implement {'cycle': {'total', 'monthly', 'annually'}, 'organisation
 
 ### List team members in organisation X
 ID = ?  
-NAME = 'get_team'  
+NAME = 'get_team_of_organisation'  
 use case = ?  
 class name = ?  
 parameters = Implement 'organisation'  
