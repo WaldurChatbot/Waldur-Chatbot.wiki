@@ -96,13 +96,15 @@ Organisation 'Waldur Maie':
 **Main scenario:**  
 
 1. The actor asks the bot “What kind of services is my organisation using?”  
-2. The bot replies “Your organisation is using <no. of services> services. They are \<list of services>.”  
+2. The bot replies “You have <no. of services> services in use in \<org_name>. They are \<list of services in use>.”  
 
 **Alternative scenarios:**  
 
 2.  
-    a) If the actor's organisation is using only one service, the bot replies “Your organisation is using 1 service. This service is \<name of service>.”  
-    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) If only one service is in use: "You have 1 service in use in \<org_name>. "The service is \<s_name>."  
+    c) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.”  
 
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
@@ -212,6 +214,33 @@ Organisation 'Waldur Maie':
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-team-members-in-organisation-x)**  
 **Associated issue: [#35](../issues/35)**  
+
+
+## UC-11
+### List providers allowed to use in organisation’s project. - TODO
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**   
+
+1. The actor asks the bot “Please give me my services in organisation \<org_name> project \<p_name>.”  
+2. The bot replies: "You have \<no_of_services>  services in use in organisation \<org_name> project \<p_name>. "They are  \<list of services in use>."  
+
+**Alternative scenario:**  
+
+2. 
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) If only one service is in use: "You have 1  service in use in organisation \<org_name> project \<p_name>. "The service is \<s_name>."  
+    c) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.”  
+    e) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.”  
+
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-providers-in-project-x-organisation-y)**  
+**Associated issue: [#44](../issues/44)**  
 
 
 ## UC-14
