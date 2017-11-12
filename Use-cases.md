@@ -47,7 +47,7 @@
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
 
 
-# Requests
+# Information
 
 
 ## UC-3
