@@ -129,7 +129,8 @@ Organisation 'Waldur Maie':
 2.  
     a) If the actor's organisation has only one virtual machine, the bot replies “You have 1 virtual machine in organisation \<org_name>. The virtual machine is \<name of VM>. It's public IP is \<IP address of VM>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
- 
+    c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines."  
+
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-virtual-machines-in-organisation-x)**  
@@ -216,6 +217,54 @@ Organisation 'Waldur Maie':
 **Associated issue: [#35](../issues/35)**  
 
 
+## UC-9
+### What happened in organisation. - TODO
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor asks the bot “What happened in my organisation \<org_name>?”  
+2. The bot replies “There have been some activities in organisation \<org_name>. They are: \<list of audit log>”  
+
+**Alternative scenario:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) The bot replies “Nothing seems to have happened lately in organisation \<org_name>.”  
+ 
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#what-happened-in-organisation-x)**  
+**Associated issue: [#36](../issues/36)**  
+
+
+## UC-10
+### What happened in organisation’s project. - TODO
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor asks the bot “What happened in my organisation \<org_name>, project \<p_name>?”  
+2. The bot replies “There have been some activities in organisation \<org_name>, project \<p_name>. They are: \<list of audit log>”  
+
+**Alternative scenario:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) The bot replies “Nothing seems to have happened lately in organisation \<org_name>, project \<p_name>.”  
+
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#what-happened-in-project-x-organisation-y)**  
+**Associated issue: [#41](../issues/41)**  
+
+
 ## UC-11
 ### List providers allowed to use in organisation’s project. - TODO
 
@@ -244,7 +293,7 @@ Organisation 'Waldur Maie':
 
 
 ## UC-12
-### List all virtual machines available for user
+### List all virtual machines available for user.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -266,6 +315,31 @@ Organisation 'Waldur Maie':
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-all-virtual-machines)**  
 **Associated issue: [#58](../issues/58)**  
+
+
+## UC-13
+### List virtual machines available for user in organisation’s project. - TODO
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor asks the bot: “What virtual machines do I have in organisation \<org_name>, project \<p_name>?”  
+2. The bot replies: "You have \<no_of_vms> virtual machines in organisation \<org_name>, project \<p_name>. Here are their names and public IPs: \<list of vms and their respective public IPs>."  
+ 
+**Alternative scenario:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) If the user has only one vm: "You have 1 virtual machine in organisation \<org_name>, project \<p_name>. The virtual machine is \<name_of_vm> and it's public IP is \<public_ip_of_vm>."  
+    c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines in organisation \<org_name>, project \<p_name>."  
+
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-virtual-machines-in-project-x-organisation-y)**  
+**Associated issue: [#45](../issues/45)**  
 
 
 ## UC-14
@@ -291,7 +365,7 @@ Organisation 'Waldur Maie':
 
 
 ## UC-15
-### List private clouds
+### List private clouds.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
