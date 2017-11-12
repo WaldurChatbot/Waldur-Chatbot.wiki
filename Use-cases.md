@@ -181,6 +181,39 @@ Organisation 'Waldur Maie':
 **Associated issue: [#9](../issues/9)**  
 
 
+## UC-8
+### List team members in organisation.
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor asks the bot “Who is working in my organisation \<org_name>?”  
+2. The bot replies:  
+`“The following people are team members of  \<org_name>:`  
+`Owners: \<names of owners separated with commas>.`  
+`Support: \<names of support personnel separated with commas>.”`  
+
+**Alternative scenario:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) If there are no support personnel, the support part is left out  
+    c) If there exists only one owner and support:  
+`“The following people are team members of  \<org_name>:`  
+`The owner: \<name of owner>.`  
+`The support: \<name of support person>.”`  
+    d) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    e) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
+
+**Implemented:** Yes.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-team-members-in-organisation-x)**  
+**Associated issue: [#35](../issues/35)**  
+
+
 ## UC-14
 ### Help. - TODO
 
