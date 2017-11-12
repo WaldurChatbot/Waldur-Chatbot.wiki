@@ -182,7 +182,7 @@ Organisation 'Waldur Maie':
 
 
 ## UC-14
-### Help
+### Help. - TODO
 
 **Preconditions:** Actor is logged. Actor is in a chat with bot.  
 
@@ -196,17 +196,42 @@ Organisation 'Waldur Maie':
 **Alternative scenario:**  
 
 2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
- 
+
+**Implemented:** No.  
 **Associated functional requirements:** 1, 1.ii, 2  
 **[Associated request](../wiki/Requests#help)**  
 **Associated issue: [#42](../issues/42)**  
+
+
+## UC-17
+### List private clouds in organisation’s project. - TODO
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**   
+
+1. The actor asks the bot “Could you please list all my private clouds in organisation \<org_name> project \<p_name>?” 
+2. The bot replies “You have \<list of private clouds> in organisation ‘\<org_name>’ project ‘\<p_name>’.”
+
+**Alternative scenario:**  
+
+2.  
+     a) The bot replies “You do not have private clouds in organisation ‘\<org_name>’ project ‘\<p_name>’.”  
+     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-private-clouds-in-project-x-organisation-y)**  
+**Associated issue: [#48](../issues/48)**   
 
 
 # Actions
 
 
 ## UC-18
-### Create a VPC - TODO along with implementation
+### Create a VPC. - TODO along with implementation
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
 
@@ -230,7 +255,7 @@ Organisation 'Waldur Maie':
 
 
 ## UC-19
-### Create a virtual machine - TODO along with implementation
+### Create a virtual machine. - TODO along with implementation
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
   
