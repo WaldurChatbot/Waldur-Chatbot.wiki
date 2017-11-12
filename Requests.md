@@ -12,7 +12,7 @@ parameters = Implement 'organisation'
 ### List providers in project X, organisation Y  
 ID = ?  
 NAME = 'get_services_project'  
-use case = ?  
+use case = [UC-11](../wiki/Use-cases#uc-11)  
 class name = ?  
 parameters = Implement {'project', 'organisation'} - if project name is unique, default 'organisation': None  
 
@@ -26,7 +26,7 @@ parameters = None
 ### List all virtual machines
 ID = 3  
 NAME = 'get_vms'  
-use case = ?  
+use case = [UC-12](../wiki/Use-cases#uc-12)  
 class name = GetVmsRequest  
 parameters = ~Implement 'type'~ None, hardcoded 'type': 'OpenStack.Instance'  
 
@@ -40,7 +40,7 @@ parameters = Implement {~'type',~ 'organisation'}, hardcoded 'type': 'OpenStack.
 ### List virtual machines in project X, organisation Y
 ID = ?  
 NAME = 'get_vms_project'  
-use case = ?  
+use case = [UC-13](../wiki/Use-cases#uc-13)  
 class name = ?  
 parameters = Implement {~'type',~ 'project', 'organisation'} - if project name is unique, default 'organisation': None, hardcoded 'type': 'OpenStack.Instance'  
 
@@ -61,49 +61,49 @@ parameters = Implement {'cycle': {'total', 'monthly', 'annually'}, 'organisation
 ### List team members in organisation X
 ID = ?  
 NAME = 'get_team_of_organisation'  
-use case = ?  
+use case = [UC-8](../wiki/Use-cases#uc-8)  
 class name = ?  
 parameters = Implement 'organisation'  
 
 ### What happened in organisation X
 ID = ?  
 NAME = 'get_audit_log_organisation'  
-use case = ?  
+use case = [UC-9](../wiki/Use-cases#uc-9)  
 class name = ?  
 parameters = Implement 'organisation'  
 
 ### What happened in project X, organisation Y
 ID = ?  
 NAME = 'get_audit_log_project'  
-use case = ?  
+use case = [UC-10](../wiki/Use-cases#uc-10)  
 class name = ?  
 parameters = Implement {'project', 'organisation'} - if project name is unique, default 'organisation': None  
 
 ### Help
 ID = ?  
 NAME = 'get_help'  
-use case = ?  
+use case = [UC-14](../wiki/Use-cases#uc-14)  
 class name = ?  
 parameters = None  
 
 ### List private clouds
 ID = ?  
 NAME = 'get_private_clouds'  
-use case = ?  
+use case = [UC-15](../wiki/Use-cases#uc-15)  
 class name = ?  
 parameters = ~Implement 'type'~ None, hardcoded 'type': 'OpenStack.Tenant'  
 
 ### List private clouds in organisation X
 ID = ?  
 NAME = 'get_private_clouds_organisation'  
-use case = ?  
+use case = [UC-16](../wiki/Use-cases#uc-16)  
 class name = ?  
 parameters = Implement {~'type',~ 'organisation'}, hardcoded 'type': 'OpenStack.Tenant'  
 
 ### List private clouds in project X, organisation Y
 ID = ?  
 NAME = 'get_private_clouds_project'  
-use case = ?  
+use case = [UC-17](../wiki/Use-cases#uc-17)  
 class name = ?  
 parameters = Implement {~'type',~ 'project', 'organisation'} - if project name is unique, default 'organisation': None, hardcoded 'type': 'OpenStack.Tenant'  
 
@@ -112,14 +112,14 @@ parameters = Implement {~'type',~ 'project', 'organisation'} - if project name i
 ### Create a VPC from provider X in project Y, organisation Y 
 ID = ?  
 NAME = 'create_vpc'  
-use case = ?  
+use case = [UC-18](../wiki/Use-cases#uc-18)  
 class name = ?  
 parameters = Implement {'provider', 'project', 'organisation', 'ram', 'cores', 'space'} - if project name is unique, default 'organisation': None
 
 ### Create a virtual machine
 ID = ?  
 NAME = 'create_vm'  
-use case = ?  
+use case = [UC-19](../wiki/Use-cases#uc-19)  
 class name = ?  
 parameters = Implement {'ip_type', 'cloud_type', 'cloud_name', 'project', 'organisation', 'ram', 'cores', 'space'} - if project name is unique, default 'organisation': None  
 
