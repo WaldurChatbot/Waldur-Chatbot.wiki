@@ -1,3 +1,4 @@
+# Currently abandoned
 ## ~UC-1~
 ### Asking for information about global cloud service data.
 
@@ -16,6 +17,7 @@
 3. The actor then replies: “What’s the number of new organisations that were registered in this month?”
 4. The bot replies with the requested number of organisations.
 
+**Implemented:** No.  
 **Associated functional requirements:** 1, 1.i, 1.ii, 1.iv, 2.i, 3
 
 ## ~UC-2~
@@ -38,7 +40,11 @@
 5. The actor replies: “Tell me about <Project 2 name>.”
 6. The bot replies with the relevant data.
 
-**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+
+
+# Requests
 
 ## UC-3
 ### Owner asks about projects he/she is participating in.  
@@ -70,8 +76,11 @@ Organisation 'Waldur Maie':
     b) If the actor has no project, the bot just replies “You don't have any projects.”  
     c) If the bot does not understand the question, it just replies “I am sorry, but I do not understand.”  
 
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-projects-by-organisations)**  
+**Associated issue: There is no issue for this currently. This request should be complete.**  
+
 
 ## UC-4
 ### Owner is asking about the providers his/her organisation is allowed to use.
@@ -91,8 +100,10 @@ Organisation 'Waldur Maie':
     a) If the actor's organisation is using only one service, the bot replies “Your organisation is using 1 service. This service is \<name of service>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-providers-in-organisation-x)**  
+**Associated issue: [#53](../issues/53)**  
 
 ## UC-5
 ### Owner is asking about the virtual machines his organisation is currently using.  
@@ -103,17 +114,19 @@ Organisation 'Waldur Maie':
 
 **Main scenario:**   
 
-1. The actor asks the bot “Can you show me which virtual machines my organisation is using?”  
-2. The bot replies “You have \<no. of VMs> virtual machines. Here are their names and public IPs \<list of names and IP addresses>.”  
+1. The actor asks the bot “Can you show me which virtual machines my organisation \<org_name> using?”  
+2. The bot replies “You have \<no. of VMs> virtual machines in organisation \<org_name>. Here are their names and public IPs \<list of names and IP addresses>.”  
 
 **Alternative scenario:**  
 
 2.  
-    a) If the actor's organisation has only one virtual machine, the bot replies “You have 1 virtual machine. The virtual machine is \<name of VM>. It's public IP is \<IP address of VM>.”  
+    a) If the actor's organisation has only one virtual machine, the bot replies “You have 1 virtual machine in organisation \<org_name>. The virtual machine is \<name of VM>. It's public IP is \<IP address of VM>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-virtual-machines-in-organisation-x)**  
+**Associated issue: [#43](../issues/43)**  
 
 ## UC-6
 ### User is asking about the organisations he/she is part of.   
@@ -133,8 +146,11 @@ Organisation 'Waldur Maie':
     a) If the actor has only one project, the bot replies “You are part of one organisation. This organisation is \<name of organisation>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-organisations)**  
+**Associated issue: There is no issue for this currently.**  
+
 
 ## UC-7
 ### Owner is asking about his organisation’s total cost annually.
@@ -153,6 +169,57 @@ Organisation 'Waldur Maie':
 
 2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 2.ii, 3, 4  
 **[Associated request](../wiki/Requests#show-expenses-of-organisation-with-a-chart)**  
+**Associated issue: [#9](../issues/9)**  
 
+
+# Actions
+
+## UC-18
+### Create a VPC - TODO along with implementation
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
+
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor writes to the bot to create a VPC, providing it with information.  
+2. The bot creates a VPC and replies with relevant data.  
+
+**Alternative scenario:**  
+
+2.  
+    a) The bot replies “VPC was not created.”  
+    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+ 
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#create-a-vpc-from-provider-x-in-project-y-organisation-y)**  
+**Associated issue: [#49](../issues/49)**  
+
+
+## UC-19
+### Create a virtual machine - TODO along with implementation
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
+  
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor writes to the bot to create a virtual machine, providing it with information.  
+2. The bot creates a virtual machine and replies with relevant data.  
+
+**Alternative scenario:**  
+
+2.  
+    a) The bot replies “Virtual machine was not created.”  
+    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#create-a-virtual-machine)**  
+**Associated issue: [#27](../issues/27)**  
