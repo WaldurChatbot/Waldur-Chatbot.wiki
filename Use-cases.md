@@ -1,4 +1,6 @@
 # Currently abandoned
+
+
 ## ~UC-1~
 ### Asking for information about global cloud service data.
 
@@ -19,6 +21,7 @@
 
 **Implemented:** No.  
 **Associated functional requirements:** 1, 1.i, 1.ii, 1.iv, 2.i, 3
+
 
 ## ~UC-2~
 ### Asking for information about monetisation and not giving enough details.
@@ -45,6 +48,7 @@
 
 
 # Requests
+
 
 ## UC-3
 ### Owner asks about projects he/she is participating in.  
@@ -105,6 +109,7 @@ Organisation 'Waldur Maie':
 **[Associated request](../wiki/Requests#list-providers-in-organisation-x)**  
 **Associated issue: [#53](../issues/53)**  
 
+
 ## UC-5
 ### Owner is asking about the virtual machines his organisation is currently using.  
 
@@ -127,6 +132,7 @@ Organisation 'Waldur Maie':
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-virtual-machines-in-organisation-x)**  
 **Associated issue: [#43](../issues/43)**  
+
 
 ## UC-6
 ### User is asking about the organisations he/she is part of.   
@@ -175,7 +181,29 @@ Organisation 'Waldur Maie':
 **Associated issue: [#9](../issues/9)**  
 
 
+## UC-14
+### Help
+
+**Preconditions:** Actor is logged. Actor is in a chat with bot.  
+
+**Actor:** Any user  
+
+**Main scenario:**  
+
+1. The actor writes to the bot “Help”.  
+2. The bot replies with information defined in help.  
+
+**Alternative scenario:**  
+
+2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+ 
+**Associated functional requirements:** 1, 1.ii, 2  
+**[Associated request](../wiki/Requests#help)**  
+**Associated issue: [#42](../issues/42)**  
+
+
 # Actions
+
 
 ## UC-18
 ### Create a VPC - TODO along with implementation
