@@ -95,14 +95,14 @@ Organisation 'Waldur Maie':
 
 **Main scenario:**  
 
-1. The actor asks the bot “What kind of services is my organisation using?”  
-2. The bot replies “You have <no. of services> services in use in \<org_name>. They are \<list of services in use>.”  
+1. The actor asks the bot “Please give me my services in \<org_name>.”  
+2. The bot replies: “You have \<no_of_services> services in use in \<org_name>. They are \<list of services in use>.”  
 
 **Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
-    b) If only one service is in use: "You have 1 service in use in \<org_name>. "The service is \<s_name>."  
+    b) If only one service is in use: “You have 1 service in use in \<org_name>. "The service is \<s_name>.”  
     c) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
     d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.”  
 
@@ -288,6 +288,58 @@ Organisation 'Waldur Maie':
 **Associated functional requirements:** 1, 1.ii, 2  
 **[Associated request](../wiki/Requests#help)**  
 **Associated issue: [#42](../issues/42)**  
+
+
+## UC-15
+### List private clouds
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor asks the bot: “Please give me my private clouds.”  
+2. The bot replies: “You have \<no_of_private_clouds> private clouds. They are \<list_of_users_private_clouds>.”  
+
+**Alternative scenario:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) If the user has only one private cloud: “You have 1 private cloud. It’s name is \<name_of_private cloud>.”  
+    c) If the user has no private clouds, the bot replies: “You don't have any private clouds.”  
+ 
+**Implemented:** Yes.  
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-private-clouds)**  
+**Associated issue: [#46](../issues/46)**  
+
+
+## UC-16
+### List private clouds in organisation. - TODO
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor asks the bot: “Please give me my private clouds in \<org_name>.”  
+2. The bot replies: “You have \<no_of_private_clouds> private clouds in \<org_name>. They are  \<list_of_private_clouds>.”  
+
+**Alternative scenario:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) If the user has only one private cloud: “You have 1 private cloud in \<org_name>. It’s name is \<name_of_private_cloud>.”  
+    c) If the user has no private clouds, the bot replies: “You don't have any private clouds in \<org_name>.”  
+    d) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    e) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.”  
+
+**Implemented:** No.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-private-clouds-in-organisation-x)**  
+**Associated issue: [#47](../issues/47)**  
 
 
 ## UC-17
