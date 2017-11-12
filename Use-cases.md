@@ -243,6 +243,31 @@ Organisation 'Waldur Maie':
 **Associated issue: [#44](../issues/44)**  
 
 
+## UC-12
+### List all virtual machines available for user
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Owner  
+
+**Main scenario:**  
+
+1. The actor asks the bot: “What virtual machines do I have?”  
+2. The bot replies: "You have \<no_of_vms> virtual machines. Here are their names and public IPs: \<list of vms and their respective public IPs>."  
+ 
+**Alternative scenario:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) If the user has only one vm: "You have 1 virtual machine. The virtual machine is \<name_of_vm> and it's public IP is \<public_ip_of_vm>."  
+    c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines."  
+ 
+**Implemented:** Yes.  
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#list-all-virtual-machines)**  
+**Associated issue: [#58](../issues/58)**  
+
+
 ## UC-14
 ### Help. - TODO
 
