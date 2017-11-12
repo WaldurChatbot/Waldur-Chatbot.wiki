@@ -17,7 +17,9 @@ Currently available information from Waldur API:
 a) Names and amount of the projects within organisation - by asking the bot about “my projects”. **[UC-3](../wiki/Use-cases#uc-3)**  
 b) Names and amount of the services used within organisation - by asking the bot about “my services”. **[UC-4](../wiki/Use-cases#uc-4)**  
 c) Names and amount of the virtual machines used within organisation - by asking the bot about “my virtual machines” **[UC-5](../wiki/Use-cases#uc-5)**  
-
+d) **[UC-5](../wiki/Use-cases#uc-5)**  
+d) **[UC-5](../wiki/Use-cases#uc-5)**  
+d) **[UC-5](../wiki/Use-cases#uc-5)**  
 ## Acquiring a token for the bot and asking about your projects.
 ### 1. Sign in with your account in [ETAIS](https://minu.etais.ee).  
 
