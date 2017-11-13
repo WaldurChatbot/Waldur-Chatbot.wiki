@@ -462,7 +462,7 @@ Organisation 'Waldur Maie':
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
 **Implemented:** No.  
-**Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 1.iv, 2.i, 3, 5  
 **[Associated request](../wiki/Requests#create-a-vpc-from-provider-x-in-project-y-organisation-y)**  
 **Associated issue: [#49](../issues/49)**  
 
@@ -486,6 +486,6 @@ Organisation 'Waldur Maie':
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
 **Implemented:** No.  
-**Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 1.iv, 2.i, 3, 5  
 **[Associated request](../wiki/Requests#create-a-virtual-machine)**  
 **Associated issue: [#27](../issues/27)**  
