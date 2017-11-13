@@ -178,7 +178,7 @@ Organisation 'Waldur Maie':
 
 2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
-**Implemented:** Yes.  
+**Implemented:** Yes, broken.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 2.ii, 3, 4  
 **[Associated request](../wiki/Requests#show-expenses-of-organisation-with-a-chart)**  
 **Associated issue: [#9](../issues/9)**  
