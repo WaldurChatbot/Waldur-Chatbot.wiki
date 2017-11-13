@@ -308,7 +308,7 @@ Organisation 'Waldur Maie':
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
-    b) If the user has only one vm: "You have 1 virtual machine. The virtual machine is \<name_of_vm> and it's public IP is \<public_ip_of_vm>."  
+    b) If the user has only one vm: "You have 1 virtual machine. The virtual machine is \<name_of_vm> and it's public IP(s): \<public_ip_of_vm>."  
     c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines."  
  
 **Implemented:** Yes.  
