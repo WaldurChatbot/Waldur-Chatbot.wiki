@@ -1,17 +1,39 @@
 ## 3rd iteration
 ### Features
-1. New requests.  
+1. Bot capable of reading messages with minor mistakes or wording differences.  
 
-2. Machine learning...  
+2. Bot chooses most relevant response based on given input.  
+
+3. Bot learns from training corpus and user input, which request should be invoked.  
+
+4. The bot can now find names from input (if specified in capital case).  
+
+5. Added following requests:  
+a) Get_organisations - by asking the bot about my organisations.  
+b) Get_private_clouds - by asking the bot about my private clouds.  
+c) Get_services_by_organisation - by asking the bot about services of organisation.  
+d) Get_vms_by_organisation - by asking the bot about virtual machines of organisation.  
+e) Get_team_of_organisation - by asking about who is working in organisation.  
+
+6. Added threshold for response confidence - if bot doesn’t find an answer with high enough confidence, it responds with “I am sorry, but I do not understand.”  
+
+7. The bot can send data as both text and graphs (pictures), but the request for graphs (Get_totalcosts) by itself is currently still in development.  
+
+8. The bot has a framework for user input filtering (asking multiple follow up questions to get all required data) but the request using it is currently in development (Create_vm, also  Create_vpc).
 
 ### [Bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ABug%20is%3Aopen)
 
-### Changes to scope: 
-#### 1. Requests
-* Finally have all the requests documented that are to be solved within our scope  
-#### 2. Use cases
+### Changes to scope:
+#### 1. Issues
+* Move issues #21, #22, #24 to 4th iteration because we have further development, which is based on those issues.
+#### 2. Requests
+* Finally have all the requests documented that are to be solved within our scope.  
+#### 3. Use cases
 * "Removed" 2 initial use cases, UC1 and UC2, from our scope (not required, unimportant, no access, etc.)  
-* Added some use cases ...  
+* All initial use cases have been documented.  
+#### 4. Functional requirements
+* Added “The bot should be able to create private cloud or virtual machine instances from user input.”
+
 ## 2nd iteration
 ### Features
 1. The bot can be accessed via Fleep and [Telegram](http://t.me/waldur_bot) chat.  
