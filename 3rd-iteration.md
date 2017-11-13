@@ -1,4 +1,5 @@
 * ### ~~[Application]()~~
+    * [[Application functionality]]
 * ### ~~[Requirements]()~~
 * ### Scope 
     * [Tasks scheduled for 4th iteration](https://github.com/WaldurChatbot/Waldur-Chatbot/milestone/4)
