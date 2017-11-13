@@ -22,6 +22,7 @@ e) Get_team_of_organisation - by asking about who is working in organisation.
 8. The bot has a framework for user input filtering (asking multiple follow up questions to get all required data) but the request using it is currently in development (Create_vm, also  Create_vpc).
 
 ### [Bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ABug%20is%3Aopen)
+[Fixed bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?q=is%3Aissue+is%3Aclosed+label%3Abug+milestone%3A%223rd+Iteration%22)
 
 ### Changes to scope:
 #### 1. Issues
