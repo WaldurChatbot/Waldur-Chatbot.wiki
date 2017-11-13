@@ -1,6 +1,6 @@
-* ### ~~[Application]()~~
+* ### Application
     * [[Application functionality]]
-* ### ~~[Requirements]()~~
+* ### [Requirements](../wiki/Functional-requirements)
 * ### Scope 
     * [Tasks scheduled for 4th iteration](https://github.com/WaldurChatbot/Waldur-Chatbot/milestone/4)
     * [Initial time estimates of issues](https://github.com/WaldurChatbot/Waldur-Chatbot/wiki/Issue-time-estimates#4th-iteration)  
