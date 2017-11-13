@@ -359,7 +359,7 @@ Organisation 'Waldur Maie':
 2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
 **Implemented:** No.  
-**Associated functional requirements:** 1, 1.ii, 2.i  
+**Associated functional requirements:** 1, 1.ii, 1.iv, 2.i  
 **[Associated request](../wiki/Requests#help)**  
 **Associated issue: [#42](../issues/42)**  
 
