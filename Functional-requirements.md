@@ -8,3 +8,4 @@
 	2) The data can be sent as a graph + accompanying text, if requested by the user. 
 3. The bot should be able to query the data from the Waldur REST API. **~[UC1](../wiki/Use-cases#uc-1), [UC2](../wiki/Use-cases#uc-2),~ [UC3](../wiki/Use-cases#uc-3), [UC4](../wiki/Use-cases#uc-4), [UC5](../wiki/Use-cases#uc-5)**
 4. The bot should be able to create graphs from queried data (if the graph is deemed helpful).
+5. The bot should be able to create private cloud or virtual machine instances from user input.
