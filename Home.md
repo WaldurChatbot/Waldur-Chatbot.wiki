@@ -1,5 +1,7 @@
 # Welcome to the Waldur-Chatbot wiki!
-
+## CI
+[![Build Status](https://travis-ci.org/WaldurChatbot/Waldur-Chatbot.svg?branch=master)](https://travis-ci.org/WaldurChatbot/Waldur-Chatbot)
+### [[Application functionality]]
 ### [[Project proposal | https://courses.cs.ut.ee/MTAT.03.138/2017_fall/uploads/Main/WaldurChatbot.pdf]]
 
 ## Project members
