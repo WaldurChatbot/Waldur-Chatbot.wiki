@@ -20,6 +20,6 @@ Alar Leemet _(aleemet)_
 ## Other deadlines
 * Intermediate demo day **`25 October`**  
 * Select a project to peer-review **`18 November`**  
-* Peer reviews due **`27 November`**  
+* [[Peer review]] **`27 November`**  
 * Peer-review responses due **`11 December`**  
 * Final Demo Day **`20 December`**  
