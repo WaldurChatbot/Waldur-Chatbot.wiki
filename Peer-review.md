@@ -1,3 +1,6 @@
+**Project we reviewed: Bring the Farmers to the Space Age!**  
+**Contact for the project: toomasveromann@gmail.com**  
+
 ## Code review
 Application is written in python, no need to build the project. :)  
 ### HTML - Markup seems to be in order
