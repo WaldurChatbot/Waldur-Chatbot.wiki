@@ -1,3 +1,12 @@
+**29.11**
+* Duration: ~20 min
+* Attendees, Client, Alar, Daniel, Märt, Silver
+* Overview of progress given
+* Specified functionalities to be done next week
+* Discussed different authentication options
+* Agreed on making a product review next meeting
+* Next meeting - 06.12
+
 **25.10**
 * Duration: ~20 minutes
 * Attendees: Client, Alar, Daniel, Märt, Silver
@@ -5,7 +14,7 @@
 * Specified functionalities, that should be finished by next week
 * Agreed on functionalities, that should be finished by the end of the iteration
 * Some feedback on setting up local project
-* Next meeting - 08.11
+* Next meeting - 29.11
 
 **18.10**
 * Duration: ~30 min
