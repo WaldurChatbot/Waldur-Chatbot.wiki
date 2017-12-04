@@ -195,9 +195,9 @@ Organisation 'Waldur Maie':
 
 1. The actor asks the bot “Who is working in my organisation \<org_name>?”  
 2. The bot replies:  
-`“The following people are team members of  \<org_name>:`  
-`Owners: \<names of owners separated with commas>.`  
-`Support: \<names of support personnel separated with commas>.”`  
+`“The following people are team members of  <org_name>:`  
+`Owners: <names of owners separated with commas>.`  
+`Support: <names of support personnel separated with commas>.”`  
 
 **Alternative scenario:**  
 
@@ -205,9 +205,9 @@ Organisation 'Waldur Maie':
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
     b) If there are no support personnel, the support part is left out  
     c) If there exists only one owner and support:  
-`“The following people are team members of  \<org_name>:`  
-`The owner: \<name of owner>.`  
-`The support: \<name of support person>.”`  
+`“The following people are team members of  <org_name>:`  
+`The owner: <name of owner>.`  
+`The support: <name of support person>.”`  
     d) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
     e) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
 
@@ -218,7 +218,7 @@ Organisation 'Waldur Maie':
 
 
 ## UC-9
-### What happened in organisation. - TODO
+### What happened in organisation.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -227,15 +227,27 @@ Organisation 'Waldur Maie':
 **Main scenario:**  
 
 1. The actor asks the bot “What happened in my organisation \<org_name>?”  
-2. The bot replies “There have been some activities in organisation \<org_name>. They are: \<list of audit log>”  
+2. The bot replies: 
+
+`“Here are the last <number_of_entries> audit log entries in  <org_name>:`
+
+`<timestamp>`
+
+`Event: <event_type>`
+
+`<message>`
+
+`User: <associated_user_full_name> (if applicable)`
+
+`..."`
 
 **Alternative scenario:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
-    b) The bot replies “Nothing seems to have happened lately in organisation \<org_name>.”  
+    b) The bot replies “Audit log in \<org_name> is empty.”  
  
-**Implemented:** No.  
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#what-happened-in-organisation-x)**  
 **Associated issue: [#36](../issues/36)**  
