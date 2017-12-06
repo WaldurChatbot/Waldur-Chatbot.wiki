@@ -15,3 +15,24 @@ https://www.dropbox.com/s/775oqwznqb45mmn/WaldurChatbot_Peer_Review.pdf?dl=0
 4. In Fleep frontend configuration, it seems that you need the chat-id to start the conversation with the bot but you get the id from the conversation with the bot.  
     * Add another step before this one, saying: “Create a new conversation with waldur.chatbot@fleep.io” in Fleep. Then the link in the instructions makes sense  
 **It was already defined correctly in the same sentence.**  
+
+## Acceptance test 
+1. Currently 	the 	list 	of 	features 	in 	the 	3rd 	iteration 	release 	notes 
+(https://github.com/WaldurChatbot/Waldur-Chatbot/wiki/Release-notes#3rd-iteration) contain some that are not included in the main functional requirements 
+(https://github.com/WaldurChatbot/Waldur-Chatbot/wiki/Functional-requirements).  
+
+**Features != Requirements, all features do not need a requirement either.**
+
+2. The Fleep link (https://fleep.io/chat?cid=G0xzIA-BQq2iiADMqjZuZA) to the live version leads to a chat that does not work. The bot does not reply at all, the chat says that Waldur-Chatbot was last active on Wednesday (this is 22.11, tested 25.11).  
+
+**That’s one of the reasons we are planning to discontinue the support for Fleep for now, as the Fleep API documentation is lacking essential information to fix these kind of issues.**
+
+3. There is no requirement or use case for the situation where you haven’t send the token. Although the bot responds in a way it is described in application functionality (see Image 2) .(https://github.com/WaldurChatbot/Waldur-Chatbot/wiki/Application-functionality).  
+
+**We have implement a new system for authentication, and will make a use case for it, thanks. Otherwise, sending a wrong token is not our problem. We just have to ensure that the system will not crash. Tokens are tested by accessing the API during requesting from the API, as the tokens expire over time.**
+
+## Code review 
+1. When using Python 3.5(as suggested in wiki) we had ‘F prefix error’ for example in file Waldur-Chatbot/backend/waldur/resources.py  
+    * log.info(f"Query initialized with {{query: '{self.query}', token: '{obscure(self.token)}'}}") had to be changed into log.info("Query initialized with {{query: '{self.query}', token: '{obscure(self.token)}'}}")  
+**We forgot to change the readme file that py3.5 is not supported since: [d501c95](https://github.com/WaldurChatbot/Waldur-Chatbot/commit/d501c95061c28a58d850f3149918bfbac8138d0d)**
+
