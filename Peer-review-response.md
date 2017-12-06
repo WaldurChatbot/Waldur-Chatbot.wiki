@@ -50,3 +50,15 @@ https://www.dropbox.com/s/775oqwznqb45mmn/WaldurChatbot_Peer_Review.pdf?dl=0
     * log.info(f"Query initialized with {{query: '{self.query}', token: '{obscure(self.token)}'}}") had to be changed into log.info("Query initialized with {{query: '{self.query}', token: '{obscure(self.token)}'}}")  
 **We forgot to change the readme file that py3.5 is not supported since: [d501c95](https://github.com/WaldurChatbot/Waldur-Chatbot/commit/d501c95061c28a58d850f3149918bfbac8138d0d)**
 
+## List of Bugs
+* IndexOutOfBoundsError  
+
+**Fleep is not supported anymore, not going to fix this within this project.**
+
+* Fleepbot Loop  
+
+**That does not look like a loop. That looks like the case when the bot receives all new requests called during the bot's downtime. So not a bug? We can not test it to verificate that it is not a bug, without having further information, like the correct log file or previous messages from the chat.**
+
+* Does not validate token, when entered  
+
+**Not a bug, because the bot is not meant to validate the token, when it receives the token.**
