@@ -31,6 +31,10 @@ https://www.dropbox.com/s/775oqwznqb45mmn/WaldurChatbot_Peer_Review.pdf?dl=0
 
 **We have implement a new system for authentication, and will make a use case for it, thanks. Otherwise, sending a wrong token is not our problem. We just have to ensure that the system will not crash. Tokens are tested by accessing the API during requesting from the API, as the tokens expire over time.**
 
+4. All the use cases listed above (except UC-6) have defined that the actor is the owner. That means the functionalities should be available only to owners. From the response in UC-8 (see Image 6) we can see that we are not included to the owners list, so it means that either the response is incorrect (the reviewers should also be in the list as owners) or we actually shouldn’t have the right to get any response to our questions in the cases where the actor should be owner. But the case of limited access is not covered by the use cases.  
+
+**We do not have access to test limited cases, which is why we will probably remove this requirement for fourth iteration.**
+
 ## Code review 
 1. When using Python 3.5(as suggested in wiki) we had ‘F prefix error’ for example in file Waldur-Chatbot/backend/waldur/resources.py  
     * log.info(f"Query initialized with {{query: '{self.query}', token: '{obscure(self.token)}'}}") had to be changed into log.info("Query initialized with {{query: '{self.query}', token: '{obscure(self.token)}'}}")  
