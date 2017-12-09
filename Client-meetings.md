@@ -1,6 +1,15 @@
+**06.12**
+* Duration: ~50 min
+* Attendees: Client, Alar, Dainel, Märt, Silver
+* Overview of progress given
+* Initial acceptance testing done
+* Some changes proposed by the client after acceptance testing
+* Agreed on making another review next meet
+* Next meeting - 13.12 (video conference)
+
 **29.11**
 * Duration: ~20 min
-* Attendees, Client, Alar, Daniel, Märt, Silver
+* Attendees: Client, Alar, Daniel, Märt, Silver
 * Overview of progress given
 * Specified functionalities to be done next week
 * Discussed different authentication options
