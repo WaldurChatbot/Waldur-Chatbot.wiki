@@ -63,12 +63,12 @@ https://www.dropbox.com/s/775oqwznqb45mmn/WaldurChatbot_Peer_Review.pdf?dl=0
 
 **Not a bug, because the bot is not meant to validate the token, when it receives the token.**
 
-* UC-4, the chat does not recognise the organisation name
-* UC-5, chatbot doesn’t understand question
-* UC-8, the chat does not recognise the organisation name
+* [UC-4](../wiki/Use-cases#uc-4), the chat does not recognise the organisation name
+* [UC-5](../wiki/Use-cases#uc-5), chatbot doesn’t understand question
+* [UC-8](../wiki/Use-cases#uc-8), the chat does not recognise the organisation name
 
-**All these bugs were caused by a known issue and this issue was fixed with commit 8ec7b5b.**
+**All these bugs were caused by a known issue and this issue was fixed with commit [8ec7b5b](https://github.com/WaldurChatbot/Waldur-Chatbot/commit/8ec7b5bad6b5a895e9363da70a3a2c7c9dee896e).**
 
-* UC-4, the chat answers in case of incorrect organisation name
+* [UC-4](../wiki/Use-cases#uc-4), the chat answers in case of incorrect organisation name
 
 **This input is considered by the bot as get_services request, not as get_services_by_organisation request. As it is not searching for any name in that request, the answer is actually correct. If explicitly asking for services of an organisation, the bot answers correctly: "!Please give me my services in organisation McDonalds" -> "Sorry, I wasn't able to find an organisation's name in your request! Please write it out capital case!". This confusion may be avoided by improving the training corpus of the bot, for which we have issue #55.**
