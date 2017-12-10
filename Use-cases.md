@@ -158,11 +158,11 @@ They are:
 Example reply:  
 ```
 You have 5 virtual machines in Waldur Chatbot testbed (LTAT.05.005):
-    WaldurChatbot Production: 192.168.42.15 / 193.40.11.175
-    Test321: 192.168.42.20 / 193.40.11.232
-    WaldurChatbot Develop: 192.168.42.23 / 193.40.11.164
+    WaldurChatbot Production: 192.168.42.15 / 167.40.16.175
+    Test321: 192.168.42.20 / 167.40.16.232
+    WaldurChatbot Develop: 192.168.42.23 / 167.40.16.164
     Test123: 192.168.42.13 / -
-    asdfg: 192.168.42.14 / 193.40.11.237
+    asdfg: 192.168.42.14 / 167.40.16.237
 ```
 
 **Alternative scenarios:**  
@@ -420,10 +420,10 @@ Example reply:
 ```
 You have 3 virtual machines in total.
 Organisation 'Waldur Chatbot testbed (LTAT.05.005)':
-    WaldurChatbot Develop: 111.11.11.111
-    WaldurChatbot Production: 111.11.11.112
+    WaldurChatbot Develop: 111.11.11.111 / -
+    WaldurChatbot Production: 111.11.11.112 / -
 Organisation 'Waldur Maie':
-    Waldur Maie machine: None
+    Waldur Maie machine: - / -
 ```
  
 **Alternative scenarios:**  
@@ -432,7 +432,7 @@ Organisation 'Waldur Maie':
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
     b) If the user has only one vm: "You have 1 virtual machine in total." + 3. and 4. 
     c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines."  
-    d) If a vm has no public IP, "None" is displayed on the IP location.
+    d) If a vm has no public IP, "-" is displayed on the IP location.
  
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
@@ -441,7 +441,7 @@ Organisation 'Waldur Maie':
 
 
 ## UC-13
-### List virtual machines available for user in organisation’s project. - TODO
+### List virtual machines available for user in organisation’s project.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -449,17 +449,32 @@ Organisation 'Waldur Maie':
 
 **Main scenario:**  
 
-1. The actor asks the bot: “What virtual machines do I have in organisation \<org_name>, project \<p_name>?”  
-2. The bot replies: "You have \<no_of_vms> virtual machines in organisation \<org_name>, project \<p_name>. Here are their names and public IPs: \<list of vms and their respective public IPs>."  
- 
+1. The actor asks the bot: “What virtual machines do I have in project \<p_name> of organisation \<org_name>?”  
+2. The bot replies: “You have \<no_of_vms> virtual machines in project \<p_name> of organisation \<org_name>.”  
+3. The bot replies: “\<list of vms and their respective IPs>.”  
+
+Example reply:
+```
+You have 5 virtual machines in project Waldur Chatbot testbed of organisation Waldur Chatbot testbed (LTAT.05.005):
+    WaldurChatbot Production: 192.168.42.15 / 111.11.11.111
+    Test123: 192.168.42.13 / -
+    asdfg: 192.168.42.14 / 111.11.11.112
+    Test321: 192.168.42.20 / 111.11.11.113
+    WaldurChatbot Develop: 192.168.42.23 / 111.11.11.114
+```
+
 **Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
-    b) If the user has only one vm: "You have 1 virtual machine in organisation \<org_name>, project \<p_name>. The virtual machine is \<name_of_vm> and it's public IP is \<public_ip_of_vm>."  
-    c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines in organisation \<org_name>, project \<p_name>."  
+    b) If the user has only one vm: "You have 1 virtual machine in project \<p_name> of organisation \<org_name>. The virtual machine is:\n    \<vm name and IPs>."  
+    c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines in project \<p_name> of organisation \<org_name>."  
+    d) If the bot couldn’t find an organisation name, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    e) If the bot couldn’t find a project in organisation, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.”  
+    f) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's nor project's name in your request! Please write it out in capital case!”  
+    g) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
 
-**Implemented:** No.  
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-virtual-machines-in-project-x-organisation-y)**  
 **Associated issue: [#45](../issues/45)**  
