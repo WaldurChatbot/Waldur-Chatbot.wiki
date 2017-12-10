@@ -16,7 +16,7 @@
 4. The actor sends the request again.  
 5. Bot answers according to the request.  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 a)  
 * 2.The bot does not understand the request saying: “I am sorry, but I do not understand.”, and the scenario ends.  
@@ -54,7 +54,7 @@ d)
 1. The user writes something that's not a request: "Hi"
 2. The bot responds with corresponding answer: "Hello"
 
-**Alternative scenario:**
+**Alternative scenarios:**
 
 2.  
     a) The bot does not understand the request saying: “I am sorry, but I do not understand.”  
@@ -72,14 +72,14 @@ d)
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
   
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
-1. The actor asks the bot “Please show me my current projects.”  
-2. The bot replies “You have \<no. of projects> projects in total.”  
-3. The bot replies “Organisation '\<org_name>':”  
-4. The bot replies “\<lists projects in organisation, each project on new line>.”  
+1. The actor asks the bot: “Please show me my current projects.”  
+2. The bot replies: “You have \<no. of projects> projects in total.”  
+3. The bot replies: “Organisation '\<org_name>':”  
+4. The bot replies: “\<lists projects in organisation, each project on new line>.”  
 
 Example reply:   
 ```
@@ -90,12 +90,12 @@ Organisation 'Waldur Chatbot testbed (LTAT.05.005)':
 Organisation 'Waldur Maie':  
     W-M project  
 ```
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
-    a) If the actor has only one project, the bot replies “You have 1 project in total.” + 3. and 4.  
-    b) If the actor has no project, the bot just replies “You don't have any projects.”  
-    c) If the bot does not understand the question, it just replies “I am sorry, but I do not understand.”  
+    a) If the actor has only one project, the bot replies: “You have 1 project in total.” + 3. and 4.  
+    b) If the actor has no project, the bot just replies: “You don't have any projects.”  
+    c) If the bot does not understand the question, it just replies: “I am sorry, but I do not understand.”  
 
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
@@ -108,16 +108,16 @@ Organisation 'Waldur Maie':
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
-1. The actor asks the bot “Please give me my service providers in organisation \<org_name>.”  
+1. The actor asks the bot: “Please give me my service providers in organisation \<org_name>.”  
 2. The bot replies: “You have access to \<no_of_services> service providers in \<org_name>.”  
 3. The bot replies: “They are:”  
 4. The bot replies: “\<list of available service providers, each provider on new line>”
 
-Example reply:   
+Example reply:  
 ```
 You have access to 5 service providers in Waldur Chatbot testbed (LTAT.05.005).
 They are:
@@ -131,7 +131,7 @@ They are:
 **Alternative scenarios:**  
 
 2.  
-    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    a) If the bot does not understand the question, it replies: “I am sorry, but I do not understand.”  
     b) If only one service is in use: “You have access to 1 service provider in \<org_name>.\nThis service is \<s_name>.”  
     c) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
     d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.”  
@@ -147,19 +147,32 @@ They are:
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**   
 
-1. The actor asks the bot “Can you show me which virtual machines my organisation \<org_name> using?”  
-2. The bot replies “You have \<no. of VMs> virtual machines in organisation \<org_name>. Here are their names and public IPs \<list of names and IP addresses>.”  
+1. The actor asks the bot: “Can you show me which virtual machines is my organisation \<org_name> using?”  
+2. The bot replies: “You have \<no. of VMs> virtual machines in \<org_name>:
+3. The bot replies: \<list of names and IP addresses, each virtual machine on new line>.”  
 
-**Alternative scenario:**  
+Example reply:  
+```
+You have 5 virtual machines in Waldur Chatbot testbed (LTAT.05.005):
+    WaldurChatbot Production: 192.168.42.15 / 193.40.11.175
+    Test321: 192.168.42.20 / 193.40.11.232
+    WaldurChatbot Develop: 192.168.42.23 / 193.40.11.164
+    Test123: 192.168.42.13 / -
+    asdfg: 192.168.42.14 / 193.40.11.237
+```
+
+**Alternative scenarios:**  
 
 2.  
-    a) If the actor's organisation has only one virtual machine, the bot replies “You have 1 virtual machine in organisation \<org_name>. The virtual machine is \<name of VM>. It's public IP is \<IP address of VM>.”  
+    a) If the actor's organisation has only one virtual machine, the bot replies “You have 1 virtual machine in \<org_name>. The virtual machine is:\n    \<vm name and IP addresses>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
-    c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines."  
+    c) If the user has no virtual machines, the bot replies: "You don't have any virtual machines in \<org_name>."  
+    d) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    e) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.”  
 
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 3  
@@ -172,14 +185,14 @@ They are:
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Any user 
+**Actor:** Member of _an organisation/multiple organisations_ 
 
 **Main scenario:**   
 
 1. The actor asks the bot “Please tell me what organisations am I part of.”  
 2. The bot replies “You are part of <no. of organisations> organisations. They are \<list of organisations>.”  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) If the actor has only one project, the bot replies “You are part of one organisation. This organisation is \<name of organisation>.”  
@@ -196,7 +209,7 @@ They are:
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**   
 
@@ -204,7 +217,7 @@ They are:
 2. The bot replies “Here is a graph about your organisation’s expenses annually.”  
 3. The bot sends a picture of a graph describing total annual costs in actor’s organisation.  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
@@ -219,7 +232,7 @@ They are:
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
@@ -229,7 +242,7 @@ They are:
 `Owners: <names of owners separated with commas>.`  
 `Support: <names of support personnel separated with commas>.”`  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
@@ -252,7 +265,7 @@ They are:
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
@@ -271,7 +284,7 @@ They are:
 
 `..."`
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
@@ -288,14 +301,14 @@ They are:
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
 1. The actor asks the bot “What happened in my organisation \<org_name>, project \<p_name>?”  
 2. The bot replies “There have been some activities in organisation \<org_name>, project \<p_name>. They are: \<list of audit log>”  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
@@ -312,14 +325,14 @@ They are:
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**   
 
 1. The actor asks the bot “Please give me my services in organisation \<org_name> project \<p_name>.”  
 2. The bot replies: "You have \<no_of_services>  services in use in organisation \<org_name> project \<p_name>. "They are  \<list of services in use>."  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2. 
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
@@ -339,7 +352,7 @@ They are:
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
@@ -358,7 +371,7 @@ Organisation 'Waldur Maie':
     Waldur Maie machine: None
 ```
  
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
@@ -377,14 +390,14 @@ Organisation 'Waldur Maie':
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
 1. The actor asks the bot: “What virtual machines do I have in organisation \<org_name>, project \<p_name>?”  
 2. The bot replies: "You have \<no_of_vms> virtual machines in organisation \<org_name>, project \<p_name>. Here are their names and public IPs: \<list of vms and their respective public IPs>."  
  
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
@@ -409,7 +422,7 @@ Organisation 'Waldur Maie':
 1. The actor writes to the bot “Help”.  
 2. The bot replies with information defined in help.  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
@@ -424,14 +437,14 @@ Organisation 'Waldur Maie':
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
 1. The actor asks the bot: “Please give me my private clouds.”  
 2. The bot replies: “You have \<no_of_private_clouds> private clouds. They are \<list_of_users_private_clouds>.”  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
@@ -449,14 +462,14 @@ Organisation 'Waldur Maie':
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**  
 
 1. The actor asks the bot: “Please give me my private clouds in \<org_name>.”  
 2. The bot replies: “You have \<no_of_private_clouds> private clouds in \<org_name>. They are  \<list_of_private_clouds>.”  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
@@ -476,14 +489,14 @@ Organisation 'Waldur Maie':
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Owner  
+**Actor:** Member of the organisation  
 
 **Main scenario:**   
 
 1. The actor asks the bot “Could you please list all my private clouds in organisation \<org_name> project \<p_name>?” 
 2. The bot replies “You have \<list of private clouds> in organisation ‘\<org_name>’ project ‘\<p_name>’.”
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
      a) The bot replies “You do not have private clouds in organisation ‘\<org_name>’ project ‘\<p_name>’.”  
@@ -510,7 +523,7 @@ Organisation 'Waldur Maie':
 1. The actor writes to the bot to create a VPC, providing it with information.  
 2. The bot creates a VPC and replies with relevant data.  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) The bot replies “VPC was not created.”  
@@ -534,7 +547,7 @@ Organisation 'Waldur Maie':
 1. The actor writes to the bot to create a virtual machine, providing it with information.  
 2. The bot creates a virtual machine and replies with relevant data.  
 
-**Alternative scenario:**  
+**Alternative scenarios:**  
 
 2.  
     a) The bot replies “Virtual machine was not created.”  
