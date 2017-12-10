@@ -2,15 +2,32 @@
 ### Features
 1. Bot is capable of creating a virtual machine.  
 2. Added following requests:  
-a)  
-b)  
-c)  
+a) get_services_by_project_and_organisation  - by asking about the providers of a specific project of an organisation  
+b) get_vms_by_project_and_organisation - by asking about virtual machines of a specific project of an organisation  
+c) get_private_clouds_by_organisation - by asking about private clouds of an organisation  
+d) get_private_clouds_by_project_and_organisation - by asking about private clouds of a specific project of an organisation  
+e) get_audit_log_by_organisation - by asking about what happened in organisation  
+f) get_audit_log_by_project - by asking about what happened in project  
+h) get_audit_log_by_project_and_organisation - by asking about what happened in in a specific project of organisation  
+i) get_total_costs_graph -  
+j) create_vm - by asking to create a vm and going through the following dialog  
+3. Better corpus - the bot should now recognize more inputs and answer with correct response with higher probability  
+    * If an use case should not trigger a request, try querying the request by NAME field in [Requests](../wiki/Requests), providing necessary parameters in correct order, also two names should have a non-name word between them.  
+4. New, more secure, authentication system via HTTPS.  
 
 ### [Bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ABug%20is%3Aopen)
 [Fixed bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3Abug+milestone%3A%224th+Iteration%22)
 
 ### Changes to scope:
-Non-functional requirements:
+#### 1. Non-functional requirements:
+* Removed 6th requirement, as this is mostly dependent on chats that are being used. Also, one Telegram chatbot instance can be used in multiple private/public chats at the same time so there’s no actual reason to add this feature.  
+* Changed 4th requirement, so instead of Staff member, we have other members of the organisation, as our peer reviewers noted that they could do the same things as owners… which was actually correct, just incorrectly defined.  
+#### 2. Use cases:
+* Added new use cases: UC-1, UC-2 and UC-20.  
+* Fixed all use cases accordingly to their implementation.  
+#### 3. Requests
+* All requests but UC-18 are implemented, because we did not have enough time to implement this.  
+
 
 ## 3rd iteration
 ### Features
