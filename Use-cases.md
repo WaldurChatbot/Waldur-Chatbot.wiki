@@ -281,24 +281,31 @@ Other: Volodymyr Leno.
 1. The actor asks the bot “What happened in my organisation \<org_name>?”  
 2. The bot replies: 
 
-`“Here are the last <number_of_entries> audit log entries in  <org_name>:`
+`Here are the last <number_of_entries> audit log entries in  <org_name>:`
+`<timestamp>`  
+`Event: <event_type>`  
+`<message>`  
+`User: <associated_user_full_name> (if applicable)`  
+`...`  
 
-`<timestamp>`
+Example reply:
+```
+Here are the last 10 audit log entries in Waldur Chatbot testbed (LTAT.05.005): 
+2017-12-08 19:25
+Event: resource_creation_succeeded
+Resource asdfg has been created.
 
-`Event: <event_type>`
-
-`<message>`
-
-`User: <associated_user_full_name> (if applicable)`
-
-`..."`
+...
+```
 
 **Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
     b) The bot replies “Audit log in \<org_name> is empty.”  
- 
+    c) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
+
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#what-happened-in-organisation-x)**  
