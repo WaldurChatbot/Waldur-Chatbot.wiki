@@ -1,3 +1,5 @@
+### [[Non functional requirements]]
+
 1. The product is already published under MIT license: https://github.com/WaldurChatbot/Waldur-Chatbot/blob/master/LICENSE
 2. The longest time we have had to wait is less than 10 seconds. Otherwise this can take longer only if the bot hasn't been deployed, or is still in deployment. Also there's a chance that the bot crashes unexpectedly - in this case, the bot might not answer at all! :)
 3. This requirement is partly satisfied. Some responses in create_vm and the response received after submitting a token via chat are faster or instantaneous. All other requests are answered in about 1,5-5 seconds.  We consider this requirement satisfied.
