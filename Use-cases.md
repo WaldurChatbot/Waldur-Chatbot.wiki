@@ -597,6 +597,51 @@ It's name is WaldurChatbot.
 **Associated issue: [#48](../issues/48)**   
 
 
+## UC-20
+### What happened in project.
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Member of the organisation  
+
+**Main scenario:**  
+
+1. The actor asks the bot “What happened in my project \<p_name>?”  
+2. The bot replies: 
+
+`Here are the last <number_of_entries> audit log entries in  <p_name>:`
+`<timestamp>`  
+`Event: <event_type>`  
+`<message>`  
+`User: <associated_user_full_name> (if applicable)`  
+`...`  
+
+Example reply:
+```
+Here are the last 10 audit log entries in project Waldur Chatbot testbed: 
+2017-12-08 19:25
+Event: resource_creation_succeeded
+Resource asdfg has been created.
+
+...
+```
+
+**Alternative scenarios:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) The bot replies “Audit log in \<p_name> is empty.”  
+    c) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find a project's name in your request! Please write it out in capital case!”  
+    d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.”  
+    e) If audit log is empty: “Audit log in \<p_name> is empty.”  
+    f) If audit log has 1 entry: “You have 1 audit log entry in \<p_name>: \<log that was already defined in main scenario>”  
+
+**Implemented:** Yes.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#what-happened-in-project-x-organisation-y)**  
+**Associated issue: [#41](../issues/41)**  
+
+
 # Actions
 
 
