@@ -112,14 +112,27 @@ Organisation 'Waldur Maie':
 
 **Main scenario:**  
 
-1. The actor asks the bot “Please give me my services in \<org_name>.”  
-2. The bot replies: “You have \<no_of_services> services in use in \<org_name>. They are \<list of services in use>.”  
+1. The actor asks the bot “Please give me my service providers in organisation \<org_name>.”  
+2. The bot replies: “You have access to \<no_of_services> service providers in \<org_name>.”  
+3. The bot replies: “They are:”  
+4. The bot replies: “\<list of available service providers, each provider on new line>”
+
+Example reply:   
+```
+You have access to 5 service providers in Waldur Chatbot testbed (LTAT.05.005).
+They are:
+    WaldurChatbot
+    NICPB HPC
+    UT HPC (Public)
+    Rocket (UT HPC)
+    UT HPC (Campus)
+```
 
 **Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
-    b) If only one service is in use: “You have 1 service in use in \<org_name>. "The service is \<s_name>.”  
+    b) If only one service is in use: “You have access to 1 service provider in \<org_name>.\nThis service is \<s_name>.”  
     c) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
     d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.”  
 
