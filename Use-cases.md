@@ -238,17 +238,24 @@ You have 5 virtual machines in Waldur Chatbot testbed (LTAT.05.005):
 **Main scenario:**  
 
 1. The actor asks the bot “Who is working in my organisation \<org_name>?”  
-2. The bot replies:  
-`“The following people are team members of  <org_name>:`  
-`Owners: <names of owners separated with commas>.`  
-`Support: <names of support personnel separated with commas>.”`  
-`Other: <names of other personnel separated with commas>.”`  
+2. The bot replies: “The following people are team members of \<org_name>:” 
+3. The bot replies: “Owners:”
+4. The bot replies: “\<list of "owner names: emails", each on new line>”
+5. The bot replies: “Support:”
+6. The bot replies: “\<list of "support personell names: emails", each on new line>”
+7. The bot replies: “Others:”
+8. The bot replies: “\<list of "type other names: emails", each on new line>”
 
 Example reply:  
 ```
 The following people are team members of Waldur Chatbot testbed (LTAT.05.005): 
-Owners: Daniel Kütt, Märt Konsap, Alar Leemet, Silver Kirotar.
-Other: Volodymyr Leno.
+Owners:
+    Daniel Kütt: em@ail.com
+    Märt Konsap: em@ail.com
+    Alar Leemet: em@ail.com
+    Silver Kirotar: em@ail.com
+Other:
+    Volodymyr Leno: em@ail.com
 ```
 **Alternative scenarios:**  
 
@@ -256,10 +263,20 @@ Other: Volodymyr Leno.
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
     b) If there are no support/other personnel, the support/other part is left out.  
     c) If there exists only one owner and support:  
+
 `“The following people are team members of  <org_name>:`  
-`The owner: <name of owner>.`  
-`The support: <name of support person>.`  
-`Other: <name of type other person>.”`  
+
+`The owner:`
+
+`<name of owner>: <email of owner>.`  
+
+`The support:`
+
+`<name of support person>: <email of support person>.`  
+
+`Other:`
+
+`<name of type other person>: <email of type other person>.”`  
     d) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
     e) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
 
