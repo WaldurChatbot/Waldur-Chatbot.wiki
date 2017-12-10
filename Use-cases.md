@@ -29,8 +29,9 @@ c)
 * 4.Same as in the main scenario.  
 * 5.Back to the second in the main scenario.  
 
-**Implemented:** Yes.
-**Associated functional requirements:** 1, 1.i, 1.ii, 1.iv, 2.i, 3
+**Implemented:** Yes.  
+**Associated functional requirements:** 1, 1.i, 1.ii, 1.iv, 2.i, 3  
+**Associated issue:** [#24](../issues/24)
 
 
 ## UC-2
