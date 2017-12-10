@@ -190,12 +190,13 @@ You have 5 virtual machines in Waldur Chatbot testbed (LTAT.05.005):
 **Main scenario:**   
 
 1. The actor asks the bot “Please tell me what organisations am I part of.”  
-2. The bot replies “You are part of <no. of organisations> organisations. They are \<list of organisations>.”  
+2. The bot replies “You are part of <no. of organisations> organisations. They are:”  
+3. The bot replies “\<list of organisations, each on new line>”
 
 **Alternative scenarios:**  
 
 2.  
-    a) If the actor has only one project, the bot replies “You are part of one organisation. This organisation is \<name of organisation>.”  
+    a) If the actor has only one project, the bot replies “You are part of 1 organisation. The organisation is \<name of organisation>.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
  
 **Implemented:** Yes.  
