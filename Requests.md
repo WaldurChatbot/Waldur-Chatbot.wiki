@@ -48,7 +48,7 @@ parameters = None
 NAME = 'get_totalcosts'  
 use case = [UC-7](../wiki/Use-cases#uc-7)  
 class name = GetTotalCostGraphRequest  
-parameters = Implement 'organisation', hardcoded 'cycle': 'last 6 months'  
+parameters = 'organisation', hardcoded 'cycle': 'last 4 months'  
 
 ### List team members in organisation X
 NAME = 'get_team_of_organisation'  
