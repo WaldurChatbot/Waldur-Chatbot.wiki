@@ -349,7 +349,7 @@ Resource asdfg has been created.
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
     b) The bot replies “Nothing seems to have happened lately in organisation \<org_name>, project \<p_name>.”  
     c) If the bot couldn’t find an organisation name, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
-    d) If the bot couldn’t find a project in organisation, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.!”  
+    d) If the bot couldn’t find a project in organisation, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.”  
     e) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's nor project's name in your request! Please write it out in capital case!”  
     f) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
     g) If audit log is empty: “Audit log in project \<p_name> of organisation <o_name> is empty.”  
@@ -362,7 +362,7 @@ Resource asdfg has been created.
 
 
 ## UC-11
-### List providers allowed to use in organisation’s project. - TODO
+### List providers allowed to use in organisation’s project.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -370,19 +370,33 @@ Resource asdfg has been created.
 
 **Main scenario:**   
 
-1. The actor asks the bot “Please give me my services in organisation \<org_name> project \<p_name>.”  
-2. The bot replies: "You have \<no_of_services>  services in use in organisation \<org_name> project \<p_name>. "They are  \<list of services in use>."  
+1. The actor asks the bot: “Please give me my service providers in project \<p_name> of organisation \<org_name>.”  
+2. The bot replies: “You have access to \<no_of_services> service providers in project \<p_name> of organisation \<org_name>.\nThey are:”  
+3. The bot replies: “\<list of organisations, each on new line>”  
+
+Example reply:  
+```
+You have access to 5 service providers in project Waldur Chatbot testbed of organisation Waldur Chatbot testbed (LTAT.05.005).
+They are:
+    UT HPC (Public)
+    WaldurChatbot
+    UT HPC (Campus)
+    NICPB HPC
+    Rocket (UT HPC)
+```
 
 **Alternative scenarios:**  
 
 2. 
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
-    b) If only one service is in use: "You have 1  service in use in organisation \<org_name> project \<p_name>. "The service is \<s_name>."  
-    c) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
-    d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.”  
-    e) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.”  
+    b) If only one service provider is available: "You have access to 1 service provider in project \<p_name> of organisation \<org_name>. This service is \<s_name>."  
+    c) If no service providers are available: "You don't have access to any service providers in project \<p_name> of organisation \<org_name>."  
+    d) If the bot couldn’t find an organisation name, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    e) If the bot couldn’t find a project in organisation, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.”  
+    f) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's nor project's name in your request! Please write it out in capital case!”  
+    g) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
 
-**Implemented:** No.  
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-providers-in-project-x-organisation-y)**  
 **Associated issue: [#44](../issues/44)**  
