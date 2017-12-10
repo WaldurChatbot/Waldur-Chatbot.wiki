@@ -305,6 +305,8 @@ Resource asdfg has been created.
     b) The bot replies “Audit log in \<org_name> is empty.”  
     c) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
     d) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
+    e) If audit log is empty: “Audit log in \<o_name> is empty.”  
+    f) If audit log has 1 entry: “You have 1 audit log entry in \<o_name>: \<log that was already defined in main scenario>”  
 
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
@@ -313,7 +315,7 @@ Resource asdfg has been created.
 
 
 ## UC-10
-### What happened in organisation’s project. - TODO
+### What happened in organisation’s project.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -321,16 +323,39 @@ Resource asdfg has been created.
 
 **Main scenario:**  
 
-1. The actor asks the bot “What happened in my organisation \<org_name>, project \<p_name>?”  
-2. The bot replies “There have been some activities in organisation \<org_name>, project \<p_name>. They are: \<list of audit log>”  
+1. The actor asks the bot “What happened in project \<p_name> of organisation \<org_name>?”  
+2. The bot replies: 
+
+`Here are the last <number_of_entries> audit log entries in project \<p_name> of organisation \<org_name>:`
+`<timestamp>`  
+`Event: <event_type>`  
+`<message>`  
+`User: <associated_user_full_name> (if applicable)`  
+`...`  
+
+Example reply:  
+```
+Here are the last 10 audit log entries in project Waldur Chatbot testbed of organisation Waldur Chatbot testbed (LTAT.05.005): 
+2017-12-08 19:25
+Event: resource_creation_succeeded
+Resource asdfg has been created.
+
+...
+```
 
 **Alternative scenarios:**  
 
 2.  
     a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
     b) The bot replies “Nothing seems to have happened lately in organisation \<org_name>, project \<p_name>.”  
+    c) If the bot couldn’t find an organisation name, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    d) If the bot couldn’t find a project in organisation, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.!”  
+    e) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's nor project's name in your request! Please write it out in capital case!”  
+    f) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
+    g) If audit log is empty: “Audit log in project \<p_name> of organisation <o_name> is empty.”  
+    h) If audit log has 1 entry: “You have 1 audit log entry in project \<p_name> of organisation <o_name>: \<log that was already defined in main scenario>”  
 
-**Implemented:** No.  
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#what-happened-in-project-x-organisation-y)**  
 **Associated issue: [#41](../issues/41)**  
