@@ -562,7 +562,7 @@ It's name is WaldurChatbot.
 
 
 ## UC-17
-### List private clouds in organisation’s project. - TODO
+### List private clouds in organisation’s project.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
@@ -570,16 +570,28 @@ It's name is WaldurChatbot.
 
 **Main scenario:**   
 
-1. The actor asks the bot “Could you please list all my private clouds in organisation \<org_name> project \<p_name>?” 
-2. The bot replies “You have \<list of private clouds> in organisation ‘\<org_name>’ project ‘\<p_name>’.”
+1. The actor asks the bot “Could you please list all my private clouds in project \<p_name> of organisation \<org_name>?” 
+2. The bot replies “You have \<no of private clouds> in project \<p_name> of organisation \<org_name>.\nThey are:”  
+3. The bot replies “\<list of private clouds, each cloud on new line>”  
 
 **Alternative scenarios:**  
 
 2.  
-     a) The bot replies “You do not have private clouds in organisation ‘\<org_name>’ project ‘\<p_name>’.”  
-     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    a) If the user has no private clouds, the bot replies “You don't have any private clouds in project \<p_name> of organisation \<org_name>.”  
+    b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    c) If the user has only one private cloud: “You have 1 private cloud in project \<p_name> of organisation \<org_name>.\nIt’s name is \<name_of_private_cloud>.”  
+    d) If the bot couldn’t find an organisation name, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    e) If the bot couldn’t find a project in organisation, it replies: “Sorry, I wasn't able to find a project with the name \<p_name>. Please check that a project with that name exists.”  
+    f) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find an organisation's nor project's name in your request! Please write it out in capital case!”  
+    g) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<organisation_name>. Please check that an organisation with that name exists.”  
 
-**Implemented:** No.  
+Example reply:
+```
+You have 1 private cloud in project Waldur Chatbot testbed of organisation Waldur Chatbot testbed (LTAT.05.005).
+It's name is WaldurChatbot.
+```
+
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
 **[Associated request](../wiki/Requests#list-private-clouds-in-project-x-organisation-y)**  
 **Associated issue: [#48](../issues/48)**   
@@ -613,7 +625,7 @@ It's name is WaldurChatbot.
 
 
 ## UC-19
-### Create a virtual machine. - TODO along with implementation
+### Create a virtual machine.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
   
@@ -621,16 +633,16 @@ It's name is WaldurChatbot.
 
 **Main scenario:**  
 
-1. The actor writes to the bot to create a virtual machine, providing it with information.  
+1. The actor writes to the bot to create a virtual machine, providing it with information. Example: “Please create a vm.” for starting.  
 2. The bot creates a virtual machine and replies with relevant data.  
 
 **Alternative scenarios:**  
 
 2.  
-    a) The bot replies “Virtual machine was not created.”  
+    a) If actor provides incorrect data or cancel the creation, the bot replies “Not creating vm.”  
     b) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
 
-**Implemented:** No.  
+**Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.i, 1.ii, 1.iii, 1.iv, 2.i, 3, 5  
 **[Associated request](../wiki/Requests#create-a-virtual-machine)**  
 **Associated issue: [#27](../issues/27)**  
