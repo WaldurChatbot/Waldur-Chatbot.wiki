@@ -1,50 +1,58 @@
-# Currently abandoned
+# Regular
 
 
-## ~UC-1~
-### Asking for information about global cloud service data.
+## UC-1
+### User authorisation.
 
-**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
+**Preconditions:** Actor is logged in and unauthorised. Actor is in a private chat with bot. User’s token is missing, invalid or has expired.  
 
-**Actor:** Staff member
+**Actor:** Member of the organisation  
 
-**Main scenario:**
+**Main scenario:**  
 
-1. The actor writes a message, asking “How many new organisations have registered this month?”
-2. The bot answers with the number of the organisations that have been registered in this month.
+1. The actor writes a message, asking about any implemented request.  
+2. The bot answers: “Needed token to query Waldur API. Token was either invalid or missing. Please send token like this '?\<TOKEN>' or use the following url: \<URL>.”  
+3. The actor provides the token by opening the URL and submitting the token in the form.  
+4. The actor sends the request again.  
+5. Bot answers according to the request.  
 
-**Alternative scenario:**
+**Alternative scenario:**  
 
-2. The bot does not understand the question and asks the actor: “Please simplify your question - I was unable to understand you!”
-3. The actor then replies: “What’s the number of new organisations that were registered in this month?”
-4. The bot replies with the requested number of organisations.
+a)  
+* 2.The bot does not understand the request saying: “I am sorry, but I do not understand.”, and the scenario ends.  
 
-**Implemented:** No.  
+b)  
+* 3.The actor provides the token via chat by writing “?\<TOKEN>”, the main scenario continues.  
+
+c)  
+* 3.The actor does not provide the token.  
+* 4.Same as in the main scenario.  
+* 5.Back to the second in the main scenario.  
+
+**Implemented:** Yes.
 **Associated functional requirements:** 1, 1.i, 1.ii, 1.iv, 2.i, 3
 
 
-## ~UC-2~
-### Asking for information about monetisation and not giving enough details.
+## UC-2
+### User is messing around with the chatbot.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
 
-**Actor:** Staff member
+**Actor:** Member of the organisation  
 
 **Main scenario:**
 
-1. The actor asks the bot “Can you explain me where does the money go every month?”
-2. The bot tries to query, but the input is too vague. The bot asks in turn “Please specify which project’s monetary situation would you like to know.”
-3. The actor replies: “I would like to know more about <Project name>.”
-4. The bot replies with the relevant data.
+1. The user writes something that's not a request: "Hi"
+2. The bot responds with corresponding answer: "Hello"
 
 **Alternative scenario:**
 
-4. The bot tries to query, but project specified by the actor does not exist. The bot asks for repeated input: “The requested project does not exist. Please specify another project!”
-5. The actor replies: “Tell me about <Project 2 name>.”
-6. The bot replies with the relevant data.
+2.  
+    a) The bot does not understand the request saying: “I am sorry, but I do not understand.”  
+    b) The bot thinks it was a request and answers: “Needed token to query Waldur API. Token was either invalid or missing. Please send token like this '?\<TOKEN>' or use the following url: \<URL>.”  
 
-**Implemented:** No.  
-**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**Implemented:** Yes.  
+**Associated functional requirements:** 1.ii, 1.iv, 2.i  
 
 
 # Information
