@@ -22,11 +22,19 @@ a)
 * 2.The bot does not understand the request saying: “I am sorry, but I do not understand.”, and the scenario ends.  
 
 b)  
-* 3.The actor provides the token via chat by writing “?\<TOKEN>”, the main scenario continues.  
+* 3.The actor provides the token via chat by writing “?\<TOKEN>”.
+* 4.The bot answers: “Thanks!”
+* 5.The actor sends the request again.  
+* 6.Bot answers according to the request.  
 
 c)  
 * 3.The actor does not provide the token.  
-* 4.Same as in the main scenario.  
+* 4.The actor sends the request again.  
+* 5.Back to the second in the main scenario.  
+
+d)  
+* 3.The actor provides invalid token.  
+* 4.The actor sends the request again.  
 * 5.Back to the second in the main scenario.  
 
 **Implemented:** Yes.  
