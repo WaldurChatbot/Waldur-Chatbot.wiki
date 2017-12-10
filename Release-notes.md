@@ -1,3 +1,17 @@
+## 4th iteration
+### Features
+1. Bot is capable of creating a virtual machine.  
+2. Added following requests:  
+a)  
+b)  
+c)  
+
+### [Bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ABug%20is%3Aopen)
+[Fixed bugs](https://github.com/WaldurChatbot/Waldur-Chatbot/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3Abug+milestone%3A%224th+Iteration%22)
+
+### Changes to scope:
+Non-functional requirements:
+
 ## 3rd iteration
 ### Features
 1. Bot capable of reading messages with minor mistakes or wording differences.  
