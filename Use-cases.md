@@ -655,7 +655,7 @@ Resource asdfg has been created.
 
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
-**[Associated request](../wiki/Requests#what-happened-in-project-x-organisation-y)**  
+**[Associated request](../wiki/Requests#what-happened-in-project-x)**  
 **Associated issue: [#41](../issues/41)**  
 
 
