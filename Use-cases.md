@@ -214,13 +214,15 @@ You have 5 virtual machines in Waldur Chatbot testbed (LTAT.05.005):
 
 **Main scenario:**   
 
-1. The actor asks the bot “Please tell me the total annual cost in my organisation \<organisation name>.”  
-2. The bot replies “Here is a graph about your organisation’s expenses annually.”  
-3. The bot sends a picture of a graph describing total annual costs in actor’s organisation.  
+1. The actor asks the bot “Please tell me the monthly costs in my organisation \<organisation name>.”   
+2. The bot sends a picture of a graph describing monthly costs in actor’s organisation.  
 
 **Alternative scenarios:**  
 
-2. If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”   
+    b) If the bot couldn’t find any names at all in user’s input, it replies: “Sorry, I wasn't able to find an organisation's name in your request! Please write it out in capital case!”  
+    c) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find an organisation with the name \<org_name>. Please check that an organisation with that name exists.” 
  
 **Implemented:** Yes.  
 **Associated functional requirements:** 1, 1.ii, 1.iv, 2.i, 2.ii, 3, 4  
