@@ -210,7 +210,7 @@ You have 5 virtual machines in Waldur Chatbot testbed (LTAT.05.005):
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
-**Actor:** Member of the organisation  
+**Actor:** Owner  
 
 **Main scenario:**   
 
@@ -669,7 +669,7 @@ Resource asdfg has been created.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
 
-**Actor:** Owner  
+**Actor:** System administrator in project (can be regular member in organisation)  
 
 **Main scenario:**  
 
@@ -693,7 +693,7 @@ Resource asdfg has been created.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
   
-**Actor:** Owner  
+**Actor:** System administrator in project (can be regular member in organisation)  
 
 **Main scenario:**  
 
