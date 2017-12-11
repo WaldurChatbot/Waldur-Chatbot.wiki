@@ -206,7 +206,7 @@ You have 5 virtual machines in Waldur Chatbot testbed (LTAT.05.005):
 
 
 ## UC-7
-### Owner is asking about his organisation’s total cost annually.
+### Owner is asking about his organisation’s monthly costs.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
 
