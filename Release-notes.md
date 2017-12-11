@@ -8,9 +8,10 @@ c) get_private_clouds_by_organisation - by asking about private clouds of an org
 d) get_private_clouds_by_project_and_organisation - by asking about private clouds of a specific project of an organisation  
 e) get_audit_log_by_organisation - by asking about what happened in organisation  
 f) get_audit_log_by_project - by asking about what happened in project  
-h) get_audit_log_by_project_and_organisation - by asking about what happened in in a specific project of organisation  
-i) get_total_costs_graph - by asking about monthly costs in an organization
-j) create_vm - by asking to create a vm and going through the following dialog  
+g) get_audit_log_by_project_and_organisation - by asking about what happened in in a specific project of organisation  
+h) get_total_costs_graph - by asking about monthly costs in an organization
+i) create_vm - by asking to create a vm and going through the following dialog
+
 3. Better corpus - the bot should now recognize more inputs and answer with correct response with higher probability  
     * If an use case should not trigger a request, try querying the request by NAME field in [Requests](../wiki/Requests), providing necessary parameters in correct order, also two names should have a non-name word between them.  
 4. New, more secure, authentication system via HTTPS.  
