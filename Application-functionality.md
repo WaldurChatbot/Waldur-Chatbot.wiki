@@ -18,7 +18,7 @@ a) Names and amount of the projects within organisation. **[UC-3](../wiki/Use-ca
 b) Names and amount of the services used within organisation. **[UC-4](../wiki/Use-cases#uc-4)**  
 c) Names and amount of the virtual machines used within organisation. **[UC-5](../wiki/Use-cases#uc-5)**  
 d) Names and amount of organisations. **[UC-6](../wiki/Use-cases#uc-6)**  
-e) Graph describing organisation's expenses annualy. **[UC-7](../wiki/Use-cases#uc-7)**  
+e) Graph describing organisation's monthly expenses. **[UC-7](../wiki/Use-cases#uc-7)**  
 f) Names of team members within every organisation with organisation name. **[UC-8](../wiki/Use-cases#uc-8)**  
 g) Names and amount of the virtual machines available for user. **[UC-12](../wiki/Use-cases#uc-12)**  
 h) Names and amount of the private clouds available for user. **[UC-15](../wiki/Use-cases#uc-15)**  
