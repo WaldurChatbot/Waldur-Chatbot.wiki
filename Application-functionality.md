@@ -44,4 +44,13 @@ s) Audit log of a project.**[UC-20](../wiki/Use-cases#uc-20)**
 ![Acquiring token](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/master/wiki/images/token_2.PNG)
 
 ### 4. Give your token to the bot.  
+## a) Giving the token directly in chat:
 ![Giving token to bot](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/master/wiki/images/token_3.PNG)
+## b) Using the link provided by the bot:
+![Trying to Query and receiving link for authentication](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/master/wiki/images/AuthLink3.PNG)
+
+![Entering the token and submitting](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/master/wiki/images/AuthLink1.PNG)
+
+![Submitted the token](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/master/wiki/images/AuthLink2.PNG)
+
+![Executing request successfully](https://raw.githubusercontent.com/WaldurChatbot/Waldur-Chatbot/master/wiki/images/AuthLink4.PNG)
