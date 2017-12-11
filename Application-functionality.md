@@ -22,6 +22,17 @@ e) Graph describing organisation's monthly expenses. **[UC-7](../wiki/Use-cases#
 f) Names of team members within every organisation with organisation name. **[UC-8](../wiki/Use-cases#uc-8)**  
 g) Names and amount of the virtual machines available for user. **[UC-12](../wiki/Use-cases#uc-12)**  
 h) Names and amount of the private clouds available for user. **[UC-15](../wiki/Use-cases#uc-15)**  
+i) Authorising. **[UC-1](../wiki/Use-cases#uc-1)**  
+j) Having a chat with bot :). **[UC-2](../wiki/Use-cases#uc-2)**  
+k) Audit log of the organisation. **[UC-9](../wiki/Use-cases#uc-9)**  
+l) Audit log of the organisation’s project. **[UC-10](../wiki/Use-cases#uc-10)**  
+m) Names of service providers in organisation’s project. **[UC-11](../wiki/Use-cases#uc-11)**  
+n) Names and IPs of virtual machines in organisation’s project. **[UC-13](../wiki/Use-cases#uc-13)**  
+o) Get help about querying other requests from the chatbot. **[UC-14](../wiki/Use-cases#uc-14)**  
+p) Names of the private clouds in organisation. **[UC-16](../wiki/Use-cases#uc-16)**  
+q) Names of the private clouds in organisation’s project. **[UC-17](../wiki/Use-cases#uc-17)**  
+r) Creating virtual machine. **[UC-19](../wiki/Use-cases#uc-19)**  
+s) Audit log of a project.**[UC-20](../wiki/Use-cases#uc-20)**  
 
 ## Acquiring a token for the bot and asking about your projects.
 ### 1. Sign in with your account in [ETAIS](https://minu.etais.ee).  
