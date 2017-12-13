@@ -1,3 +1,11 @@
+**13.12**
+* Duration: ~10 min
+* Attendees: Client, Alar, Daniel, Silver
+* Video conference
+* Agreed that client will give final thoughts on product during this week.
+* Agreed that final changes will be implemented during the next weeks.
+* Next meeting - TBA
+
 **06.12**
 * Duration: ~50 min
 * Attendees: Client, Alar, Dainel, Märt, Silver
