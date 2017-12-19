@@ -22,4 +22,4 @@ Alar Leemet _(aleemet)_
 * Select a project to peer-review **`18 November`**  
 * **[[Peer review]] `27 November`**  
 * **[[Peer-review response]] `11 December`**  
-* Final Demo Day **`20 December`**  
+* **[[Final Demo Day]] `20 December`**  
