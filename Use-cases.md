@@ -43,7 +43,7 @@ d)
 
 
 ## UC-2
-### User is messing around with the chatbot.
+### User is casually chatting with the chatbot.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.
 
@@ -669,7 +669,7 @@ Resource asdfg has been created.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
 
-**Actor:** System administrator in project (can be regular member in organisation)  
+**Actor:** System administrator or project manager (can be regular member in organisation)  
 
 **Main scenario:**  
 
@@ -693,7 +693,7 @@ Resource asdfg has been created.
 
 **Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot. Actor has privileges for creating instances.  
   
-**Actor:** System administrator in project (can be regular member in organisation)  
+**Actor:** System administrator or project manager (can be regular member in organisation)  
 
 **Main scenario:**  
 
