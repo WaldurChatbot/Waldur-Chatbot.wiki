@@ -661,6 +661,51 @@ Resource asdfg has been created.
 **Associated issue: [#41](../issues/41)**  
 
 
+## UC-21
+### Information about a virtual machine.
+
+**Preconditions:** Actor is logged in and authorised. Actor is in a private chat with bot.  
+
+**Actor:** Member of the organisation  
+
+**Main scenario:**  
+
+1. The actor asks the bot “What's the state of virtual machine \<v_name>?”  
+2. The bot replies:  
+`Current information about virtual machine \<v_name>:`
+`Organisation: \<o_name>`  
+`Project: \<p_name>`  
+`Provider: \<provider_name>`  
+`Internal IP(s): \<internal ip addresses>`  
+`External IP(s): \<external ip addresses>`  
+`Security groups: \<security groups>`  
+`Status: \<status>`  
+
+Example reply:
+```
+Current information about virtual machine WonderMachine:
+    Organisation: Waldur Maie
+    Project: W-M project
+    Provider: ThisIsAWmVm
+    Internal IP(s): 192.168.42.24
+    External IP(s): -
+    Security groups: ssh, default
+    Status: OK
+```
+
+**Alternative scenarios:**  
+
+2.  
+    a) If the bot does not understand the question, it replies “I am sorry, but I do not understand.”  
+    b) If the bot couldn’t find any names at all, it replies: “Sorry, I wasn't able to find a virtual machine’s name in your request! Please write it out in capital case!”  
+    c) If the bot couldn’t find a relevant name, it replies: “Sorry, I wasn't able to find a virtual machine with the name “\<v_name>”. Please check that a virtual machine with that name exists.”  
+
+**Implemented:** Yes.  
+**Associated functional requirements:** 1, 1.ii, 1.iii, 1.iv, 2.i, 3  
+**[Associated request](../wiki/Requests#information-about-virtual-machine)**  
+**Associated issue: [#71](../issues/71)** 
+
+
 # Actions
 
 
