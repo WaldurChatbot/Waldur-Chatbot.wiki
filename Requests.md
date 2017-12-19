@@ -98,6 +98,12 @@ use case = [UC-17](../wiki/Use-cases#uc-17)
 class name = GetPrivateCloudsByProjectAndOrganisationRequest  
 parameters = {'project', 'organisation'}, hardcoded 'type': 'OpenStack.Tenant'  
 
+### Information about virtual machine
+NAME = 'get_vm_info'  
+use case = [UC-21](../wiki/Use-cases#uc-21)  
+class name = GetVmInfoRequest  
+parameters = 'virtual machine'  
+
 ## Actions
 
 ### Create a VPC from provider X in project Y, organisation Y 
