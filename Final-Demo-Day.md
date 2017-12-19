@@ -1,0 +1,3 @@
+The biggest changes we made were about the scope. At first, we did not have a clear picture of what exactly should be done by the end of the project, as neither we nor the client knew exactly what could be done. At first, we only had some ideas about what should be completed - later, when we became aware of our abilities and progress. In time the client was able to precisely specify, what should supported by our product, and we were able to achieve all but 2 of them. 
+
+Another thing that could have been done better was work assignment and division. Also, some of us weren’t able to commit to the project as much as others and most of the work was done during the week before the deadlines. ...
